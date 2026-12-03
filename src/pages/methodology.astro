@@ -14,7 +14,7 @@ import Layout from '../layouts/Layout.astro';
   </div>
   <div class="page-body">
     <div class="prose">
-      <p><em>Last reviewed: December 3, 2026.</em></p>
+      <p><em>Last reviewed: December 3, 2026. Federal and state figures are for wages paid in 2026.</em></p>
 
       <h2>1. Federal income tax</h2>
       <p>The calculator treats your salary as annual wages and applies the 2026 rules from IRS Revenue Procedure 2025-32:</p>
@@ -30,9 +30,17 @@ import Layout from '../layouts/Layout.astro';
         <li>Medicare: 1.45% of all wages, plus the 0.9% Additional Medicare Tax on wages above $200,000 (the threshold employers use for withholding).</li>
       </ul>
 
-      <h2>3. State income tax</h2>
-      <p>For each state we store either "no tax on wages," a flat rate, or a bracket table, along with a state standard deduction. Nine states — Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming — have no income tax on wages.</p>
-      <p><strong>Known limitation:</strong> the state tables are simplified (no personal exemptions, credits, or local taxes) and were last fully reviewed against 2023–2024 published rates. Several states have cut their rates since then — among them Georgia, Idaho, Indiana, Iowa, Louisiana, Mississippi, Montana, North Carolina and South Carolina — so in those states the estimate will tend to <em>overstate</em> state tax. A full 2026 update of every state is in progress, and this page will list each state's data year when it is complete.</p>
+      <h2>3. State income tax (2026)</h2>
+      <p>For each state we store "no tax on wages," a flat rate, or a bracket table for single and joint filers, plus the state standard deduction and personal exemptions. Exemptions that a state gives as a <em>credit</em> (for example California, Arkansas, Delaware, Iowa, Nebraska and Oregon) are subtracted from the tax instead. Nine states — Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming — have no income tax on wages.</p>
+      <p>The base data is the Tax Foundation's compilation of 2026 state rates, brackets and deductions as of January 1, 2026, drawn from state statutes and forms. Five states then cut 2026 rates during their legislative sessions, retroactive to January 1, and the calculator uses the new law:</p>
+      <ul>
+        <li><strong>Georgia</strong> (HB 463): flat 4.99%, standard deduction $15,000 single / $30,000 joint</li>
+        <li><strong>Arkansas</strong> (HB 1001 / SB 1): top rate 3.7%</li>
+        <li><strong>South Carolina</strong> (H.4216, Act 110): 1.99% up to $30,000, 5.21% above; the state no longer uses the federal standard deduction</li>
+        <li><strong>Utah</strong> (SB 60): flat 4.45%</li>
+        <li><strong>West Virginia</strong> (SB 392): rates cut about 5%, top rate 4.58%</li>
+      </ul>
+      <p><strong>Simplifications:</strong> local income taxes (for example New York City, Maryland counties, Indiana counties, many Ohio and Pennsylvania cities) are not included. Dependent exemptions, state credits such as state EITCs, and most income-based phaseouts are not modeled; the exceptions are Connecticut's personal exemption phaseout and Utah's taxpayer credit phaseout. Alabama and Oregon let filers deduct some federal tax; that is not modeled either, so results for those two states run slightly high. South Carolina's new income-adjusted deduction for lower incomes is not yet modeled.</p>
 
       <h2>4. Pay periods</h2>
       <p>Annual results are divided by 12 (monthly), 26 (biweekly), 52 (weekly) and 260 (working days).</p>
@@ -50,7 +58,8 @@ import Layout from '../layouts/Layout.astro';
         <li>IRS, Revenue Procedure 2025-32 and news release IR-2025-103 (2026 brackets, standard deduction, credits)</li>
         <li>IRS, Publication 15-T (2026), Federal Income Tax Withholding Methods</li>
         <li>Social Security Administration, 2026 Social Security Changes fact sheet (wage base, FICA rates)</li>
-        <li>State departments of revenue / taxation, published rate schedules</li>
+        <li>Tax Foundation, "State Individual Income Tax Rates and Brackets, 2026" (compiled from state statutes, forms and instructions)</li>
+        <li>Enacted 2026 legislation: Georgia HB 463, Arkansas HB 1001/SB 1, South Carolina H.4216 (Act 110), Utah SB 60, West Virginia SB 392, and the corresponding revenue department notices</li>
       </ul>
 
       <h2>7. Corrections</h2>

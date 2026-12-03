@@ -9,7 +9,7 @@ const stateList = Object.entries(STATE_TAX)
 
 <Layout
   title="US Paycheck Calculator — Free Take-Home Pay Estimator (2026)"
-  description="Calculate your exact US take-home pay after federal tax, state tax, Social Security, and Medicare. Uses 2026 IRS brackets, standard deductions and the 2026 Social Security wage base."
+  description="Calculate your exact US take-home pay after federal tax, state tax, Social Security, and Medicare. Uses 2026 IRS brackets, 2026 state income tax rates for all 50 states, and the 2026 Social Security wage base."
 >
 
   <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
@@ -88,7 +88,7 @@ const stateList = Object.entries(STATE_TAX)
         </button>
 
         <p class="disclaimer">
-          Federal: 2026 IRS rates. State: see <a href="/methodology">methodology</a> for each state's data year. Does not include local taxes or pre-tax benefit deductions.
+          2026 federal and state rates, including state cuts enacted during 2026. Does not include local taxes or pre-tax benefit deductions. <a href="/methodology">Methodology</a>.
         </p>
       </div>
 
@@ -193,7 +193,7 @@ const stateList = Object.entries(STATE_TAX)
         <div class="info-card">
           <div class="info-icon">🗺️</div>
           <h3>State Income Tax</h3>
-          <p>Every state has different rules — from no tax on wages (Texas, Florida, Nevada…) to progressive systems topping out at 13.3% (California). State brackets come from each state's published tables; the <a href="/methodology">methodology page</a> lists what is and isn't modeled.</p>
+          <p>Every state has different rules — from no tax on wages (Texas, Florida, Nevada…) to progressive systems topping out at 13.3% (California). State brackets and deductions are 2026 figures, including the rate cuts Georgia, Arkansas, South Carolina, Utah and West Virginia passed mid-year. The <a href="/methodology">methodology page</a> lists what is and isn't modeled.</p>
         </div>
         <div class="info-card">
           <div class="info-icon">🔒</div>

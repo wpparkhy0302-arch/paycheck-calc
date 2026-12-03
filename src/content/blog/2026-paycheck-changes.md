@@ -67,6 +67,20 @@ Because traditional 401(k) contributions come out before federal and (in most st
 - **Contributions don't reduce FICA.** Social Security and Medicare are still calculated on your full salary.
 - **High earners' catch-up contributions go to Roth.** Starting in 2026, if your FICA wages from your current employer were over $150,000 in 2025, any age-50+ catch-up contributions must be Roth (after-tax). Your regular $24,500 can still be traditional. This lowers take-home pay compared with a pre-tax catch-up of the same size.
 
+## State income tax: more than a dozen states cut rates
+
+State withholding changed more than federal in 2026. Rates scheduled in earlier laws took effect on January 1 — Indiana to 2.95%, Kentucky to 3.5%, Mississippi to 4% (above the first $10,000), North Carolina to 3.99%, Ohio to a flat 2.75% above $26,050, Nebraska's top rate to 4.55%, Oklahoma's top rate to 4.5%, and Montana's top rate to 5.65%. Then five legislatures cut again during the year, back-dated to January 1:
+
+| State | 2026 change | Law |
+|---|---|---|
+| Georgia | Flat rate 5.19% → 4.99%; standard deduction $15,000 / $30,000 | HB 463 |
+| Arkansas | Top rate 3.9% → 3.7% | HB 1001 / SB 1 |
+| South Carolina | 1.99% up to $30,000 and 5.21% above (top was 6%) | H.4216 (Act 110) |
+| Utah | 4.5% → 4.45% | SB 60 |
+| West Virginia | Every rate cut about 5%; top 4.82% → 4.58% | SB 392 |
+
+Because these cuts were retroactive but payroll tables changed only in spring or summer, employees in those states had too much withheld for the first months of 2026. That difference comes back as a larger state refund in 2027; nothing needs to be done on the W-4 to get it. The [calculator](/) uses the new 2026 rates for every state.
+
 ## Checklist for the year
 
 - Compare your first and last pay stubs of the year: if nothing changed but the date, the difference should be small (see the table above).
@@ -80,4 +94,4 @@ The IRS publishes next year's brackets and standard deduction each fall, and the
 
 ---
 
-*Sources: IRS Revenue Procedure 2025-32 and news release IR-2025-103 (Oct. 9, 2025); IRS news release IR-2025-111 (Nov. 13, 2025); IRS Publication 15-T (2026); Social Security Administration, "2026 Social Security Changes" fact sheet.*
+*Sources: Tax Foundation, "State Individual Income Tax Rates and Brackets, 2026"; Georgia HB 463, Arkansas HB 1001/SB 1, South Carolina H.4216, Utah SB 60, West Virginia SB 392; IRS Revenue Procedure 2025-32 and news release IR-2025-103 (Oct. 9, 2025); IRS news release IR-2025-111 (Nov. 13, 2025); IRS Publication 15-T (2026); Social Security Administration, "2026 Social Security Changes" fact sheet.*
