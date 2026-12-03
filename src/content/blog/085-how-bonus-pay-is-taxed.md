@@ -1,6 +1,6 @@
 ---
 title: "How Bonus Pay Is Taxed: Withholding Rules"
-description: "How Bonus Pay Is Taxed: Withholding Rules — everything you need to know about how it works and affects your paycheck."
+description: "Few paycheck events generate more confusion than a bonus that seems to vanish into withholding. The IRS treats bonuses as 'supplemental wages,' and…"
 pubDate: 2026-06-17
 tags: ["bonus","withholding"]
 ---

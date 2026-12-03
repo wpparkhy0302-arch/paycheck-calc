@@ -1,6 +1,6 @@
 ---
 title: "Claiming Dependents on Your Tax Return"
-description: "Claiming Dependents on Your Tax Return — a practical guide for US taxpayers in 2025."
+description: "The IRS dependent rules split into two distinct categories — qualifying child and qualifying relative — each with its own tests. Claiming a dependent…"
 pubDate: 2026-06-20
 tags: ["dependents","filing"]
 ---

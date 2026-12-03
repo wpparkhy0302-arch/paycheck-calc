@@ -1,6 +1,6 @@
 ---
 title: "How to Use Your Tax Refund Wisely"
-description: "How to Use Your Tax Refund Wisely — actionable strategies to keep more of your paycheck."
+description: "A tax refund isn't a bonus from the government — it's the return of your own money that was over-withheld throughout the year, interest-free, to the IRS."
 pubDate: 2026-06-23
 tags: ["refund","personal finance"]
 ---

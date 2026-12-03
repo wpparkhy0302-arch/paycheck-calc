@@ -1,44 +1,47 @@
-// ─── Federal Tax Brackets 2025 ───────────────────────────────────────────────
+// ─── Federal Tax Brackets 2026 ───────────────────────────────────────────────
+// Source: IRS Rev. Proc. 2025-32 (IR-2025-103), tax year 2026, incl. OBBBA changes.
 // Format: [upperBound, rateForThisBracket]
 // The bracket applies to income from the previous upper bound up to this upper bound.
 
+export const TAX_YEAR = 2026;
+
 export const FEDERAL_BRACKETS = {
   single: [
-    [11925,   0.10],
-    [48475,   0.12],
-    [103350,  0.22],
-    [197300,  0.24],
-    [250525,  0.32],
-    [626350,  0.35],
+    [12400,   0.10],
+    [50400,   0.12],
+    [105700,  0.22],
+    [201775,  0.24],
+    [256225,  0.32],
+    [640600,  0.35],
     [Infinity, 0.37],
   ],
   married: [
-    [23850,   0.10],
-    [96950,   0.12],
-    [206700,  0.22],
-    [394600,  0.24],
-    [501050,  0.32],
-    [751600,  0.35],
+    [24800,   0.10],
+    [100800,  0.12],
+    [211400,  0.22],
+    [403550,  0.24],
+    [512450,  0.32],
+    [768700,  0.35],
     [Infinity, 0.37],
   ],
 };
 
 export const FEDERAL_STANDARD_DEDUCTION = {
-  single:  15000,
-  married: 30000,
+  single:  16100,
+  married: 32200,
 };
 
-// Child Tax Credit: $2,000 per qualifying dependent (under 17)
-export const CHILD_TAX_CREDIT = 2000;
+// Child Tax Credit: $2,200 per qualifying child under 17 (OBBBA, 2025+)
+export const CHILD_TAX_CREDIT = 2200;
 
 // ─── FICA ────────────────────────────────────────────────────────────────────
 export const SS_RATE      = 0.062;
-export const SS_WAGE_BASE = 176100; // 2025 Social Security wage base
+export const SS_WAGE_BASE = 184500; // 2026 Social Security wage base (SSA)
 export const MEDICARE_RATE               = 0.0145;
 export const ADDITIONAL_MEDICARE_RATE    = 0.009;
 export const ADDITIONAL_MEDICARE_THRESHOLD = { single: 200000, married: 250000 };
 
-// ─── State Tax Data 2024 ─────────────────────────────────────────────────────
+// ─── State Tax Data (last full review: 2024 tables — see /methodology) ─────────────────────────────────────────────────────
 // type: 'none' | 'flat' | 'brackets'
 // For 'flat': rate applies to taxable income (gross - deduction)
 // For 'brackets': brackets array is [upperBound, rate]

@@ -1,6 +1,6 @@
 ---
 title: "Commission Pay and Tax Withholding"
-description: "Commission Pay and Tax Withholding — everything you need to know about how it works and affects your paycheck."
+description: "Sales commissions are taxed under the same IRS supplemental wage rules as bonuses, which surprises many commission-based employees the first time a big…"
 pubDate: 2026-06-18
 tags: ["commission","withholding"]
 ---

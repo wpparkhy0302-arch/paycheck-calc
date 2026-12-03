@@ -1,6 +1,6 @@
 ---
 title: "Inheriting Money or Property: Tax Implications"
-description: "Inheriting Money or Property: Tax Implications — how this life event changes your tax situation and take-home pay."
+description: "Here's the most important fact to know: money or property you inherit is generally not taxable income to you at the federal level. There's no 'inheritance…"
 pubDate: 2026-07-08
 tags: ["inheritance","estate"]
 ---

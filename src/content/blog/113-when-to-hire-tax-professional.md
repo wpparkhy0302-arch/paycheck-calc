@@ -1,6 +1,6 @@
 ---
 title: "When to Hire a Tax Professional vs DIY"
-description: "When to Hire a Tax Professional vs DIY — actionable strategies to keep more of your paycheck."
+description: "A common assumption is that tax software is for 'normal' people and a CPA is for the wealthy. In reality, the deciding factor is the complexity of your…"
 pubDate: 2026-06-23
 tags: ["CPA","strategy"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Child and Dependent Care Credit: Who Qualifies?"
-description: "Child and Dependent Care Credit: Who Qualifies? — eligibility, amounts, and how to claim this valuable tax credit."
+description: "Unlike the Child Tax Credit, which is about simply having a qualifying child, the Child and Dependent Care Credit exists specifically to offset what you…"
 pubDate: 2026-07-04
 tags: ["dependent care","credits"]
 ---

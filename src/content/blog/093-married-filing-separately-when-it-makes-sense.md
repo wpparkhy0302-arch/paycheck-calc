@@ -1,7 +1,8 @@
 ---
 title: "Married Filing Separately: When It Makes Sense"
-description: "Married Filing Separately: When It Makes Sense — a practical guide for US taxpayers in 2025."
+description: "Married Filing Separately (MFS) almost always results in a higher combined tax bill than filing jointly, because it strips away access to several of the…"
 pubDate: 2026-06-19
+updatedDate: 2026-12-03
 tags: ["married","filing"]
 ---
 
@@ -16,7 +17,7 @@ Married Filing Separately (MFS) almost always results in a higher combined tax b
 - **Child and Dependent Care Credit** — generally disallowed
 - **Student loan interest deduction** — completely disallowed
 - **IRA deduction** — phases out at much lower income than MFJ
-- **Standard deduction** — only $15,000 each (not the $30,000 combined MFJ gets), and if one spouse itemizes, the other **must** itemize too, even with few expenses
+- **Standard deduction** — only $15,750 each for 2025 (not the $31,500 combined MFJ gets), and if one spouse itemizes, the other **must** itemize too, even with few expenses
 
 ## When MFS Actually Helps
 

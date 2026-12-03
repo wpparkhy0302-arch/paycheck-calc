@@ -1,6 +1,6 @@
 ---
 title: "Commuter Benefits: Transit and Parking Tax Savings"
-description: "Commuter Benefits: Transit and Parking Tax Savings — everything you need to know about how it works and affects your paycheck."
+description: "Commuter benefits let you pay for transit passes, vanpooling, and workplace parking with pre-tax dollars, under IRC Section 132(f) — one of the few fringe…"
 pubDate: 2026-06-17
 tags: ["commuter benefits","deductions"]
 ---

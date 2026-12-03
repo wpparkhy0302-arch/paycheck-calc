@@ -1,6 +1,6 @@
 ---
 title: "How Wage Garnishments and Levies Work"
-description: "How Wage Garnishments and Levies Work — everything you need to know about how it works and affects your paycheck."
+description: "A wage garnishment is a court or government order requiring your employer to withhold part of your paycheck and send it directly to a creditor, before the…"
 pubDate: 2026-06-16
 tags: ["garnishment","payroll"]
 ---

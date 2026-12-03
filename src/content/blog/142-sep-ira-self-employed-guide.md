@@ -1,6 +1,6 @@
 ---
 title: "SEP IRA: The Best Retirement Plan for Self-Employed?"
-description: "SEP IRA: The Best Retirement Plan for Self-Employed? — how retirement accounts and investments affect your tax bill."
+description: "A SEP IRA (Simplified Employee Pension) lets self-employed individuals and small business owners contribute far more than a standard IRA — while requiring…"
 pubDate: 2026-06-29
 tags: ["SEP IRA","self-employed"]
 ---

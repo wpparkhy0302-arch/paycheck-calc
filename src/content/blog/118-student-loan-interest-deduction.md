@@ -1,6 +1,6 @@
 ---
 title: "Student Loan Interest Deduction: 2025 Guide"
-description: "Student Loan Interest Deduction: 2025 Guide — actionable strategies to keep more of your paycheck."
+description: "Unlike most deductions covered on this site, the student loan interest deduction is an above-the-line adjustment — you can claim it even if you take the…"
 pubDate: 2026-06-24
 tags: ["student loans","deductions"]
 ---

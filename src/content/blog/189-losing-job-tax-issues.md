@@ -1,6 +1,6 @@
 ---
 title: "Losing Your Job: Tax Issues and Unemployment Benefits"
-description: "Losing Your Job: Tax Issues and Unemployment Benefits — how this life event changes your tax situation and take-home pay."
+description: "Losing a job is stressful enough without tax complications — but several things need attention quickly to avoid costly mistakes."
 pubDate: 2026-07-08
 tags: ["unemployment","job loss"]
 ---

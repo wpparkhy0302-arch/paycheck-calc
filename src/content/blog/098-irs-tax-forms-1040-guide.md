@@ -1,6 +1,6 @@
 ---
 title: "IRS Tax Forms: 1040, 1040-SR, and Schedules Guide"
-description: "IRS Tax Forms: 1040, 1040-SR, and Schedules Guide — a practical guide for US taxpayers in 2025."
+description: "Since 2018, the IRS consolidated several old 1040 variants (1040-A, 1040-EZ) into a single Form 1040, with additional detail pushed onto numbered…"
 pubDate: 2026-06-20
 tags: ["forms","filing"]
 ---

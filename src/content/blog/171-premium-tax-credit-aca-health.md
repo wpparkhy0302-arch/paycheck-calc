@@ -1,6 +1,6 @@
 ---
 title: "Premium Tax Credit: ACA Health Insurance Subsidy"
-description: "Premium Tax Credit: ACA Health Insurance Subsidy — eligibility, amounts, and how to claim this valuable tax credit."
+description: "If you buy health insurance through the Health Insurance Marketplace (healthcare.gov or your state exchange) instead of getting it through an employer…"
 pubDate: 2026-07-05
 tags: ["ACA","health insurance"]
 ---

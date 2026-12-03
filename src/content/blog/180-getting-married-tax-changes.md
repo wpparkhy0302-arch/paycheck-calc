@@ -1,7 +1,8 @@
 ---
 title: "Getting Married: How Your Taxes Change"
-description: "Getting Married: How Your Taxes Change — how this life event changes your tax situation and take-home pay."
+description: "The IRS doesn't care when during the year you got married — if you're legally married on December 31, you're treated as married for the entire tax year."
 pubDate: 2026-07-06
+updatedDate: 2026-12-03
 tags: ["marriage","life events"]
 ---
 
@@ -27,7 +28,7 @@ Combining incomes doesn't always help or hurt in the same direction:
 | One spouse earns much more than the other | **Marriage bonus** — lower earner's income effectively gets taxed at a lower combined rate |
 | Both spouses earn similar, high incomes | **Marriage penalty** — combined income pushes more dollars into higher brackets than two single returns would |
 
-For 2025, the MFJ standard deduction is **$30,000** — exactly double the single filer's $15,000 — which neutralizes some but not all of the penalty at high incomes, since the upper tax brackets for MFJ aren't always double the single thresholds.
+For 2025, the MFJ standard deduction is **$31,500** — exactly double the single filer's $15,750 — which neutralizes some but not all of the penalty at high incomes, since the upper tax brackets for MFJ aren't always double the single thresholds.
 
 ## Updating Your W-4
 

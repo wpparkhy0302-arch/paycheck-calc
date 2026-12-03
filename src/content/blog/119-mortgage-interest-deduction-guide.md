@@ -1,13 +1,14 @@
 ---
 title: "Mortgage Interest Deduction: What Homeowners Can Claim"
-description: "Mortgage Interest Deduction: What Homeowners Can Claim — actionable strategies to keep more of your paycheck."
+description: "The mortgage interest deduction gets a lot of attention, but for a growing share of homeowners it doesn't actually change their tax bill — because it only…"
 pubDate: 2026-06-24
+updatedDate: 2026-12-03
 tags: ["mortgage","homeowner"]
 ---
 
 ## The Deduction That Only Matters If You Itemize
 
-The mortgage interest deduction gets a lot of attention, but for a growing share of homeowners it doesn't actually change their tax bill — because it only has value if your total itemized deductions exceed the standard deduction ($15,000 single / $30,000 married filing jointly in 2025).
+The mortgage interest deduction gets a lot of attention, but for a growing share of homeowners it doesn't actually change their tax bill — because it only has value if your total itemized deductions exceed the standard deduction ($15,750 single / $31,500 married filing jointly for 2025).
 
 ## How Much Mortgage Debt Qualifies
 
@@ -15,13 +16,13 @@ You can deduct interest on up to **$750,000** of acquisition debt ($375,000 if m
 
 ## A Worked Example
 
-A married couple with a $500,000 mortgage at 6.5% pays roughly $32,000 in interest in year one. Combined with $8,000 in state and local taxes (capped at $10,000 under SALT rules) and $3,000 in charitable giving, their itemized total is about $43,000 — clearing the $30,000 standard deduction and saving them tax on the $13,000 difference, worth roughly $2,860 at a 22% marginal rate.
+A married couple with a $500,000 mortgage at 6.5% pays roughly $32,000 in interest in year one. Combined with $8,000 in state and local taxes (well under the SALT cap) and $3,000 in charitable giving, their itemized total is about $43,000 — clearing the $31,500 standard deduction and saving them tax on the $11,500 difference, worth roughly $2,530 at a 22% marginal rate.
 
-Compare that to a couple with a $150,000 mortgage paying $9,500 in interest: combined with $10,000 SALT and $2,000 charity, their itemized total is $21,500 — still below the $30,000 standard deduction, meaning the mortgage interest deduction provides **zero** additional benefit for them. They're better off taking the standard deduction.
+Compare that to a couple with a $150,000 mortgage paying $9,500 in interest: combined with $10,000 SALT and $2,000 charity, their itemized total is $21,500 — still below the $31,500 standard deduction, meaning the mortgage interest deduction provides **zero** additional benefit for them. They're better off taking the standard deduction.
 
 ## The SALT Cap Interacts With This Deduction
 
-State and local tax (property tax + either income or sales tax) is capped at $10,000 for deduction purposes regardless of filing status. In high-property-tax states, this cap is often maxed out on its own, meaning mortgage interest is the main lever left to push total itemized deductions above the standard deduction threshold.
+State and local tax (property tax plus either income or sales tax) is capped at $40,000 for 2025 and $40,400 for 2026 under the One Big Beautiful Bill Act (it was $10,000 from 2018 through 2024); the cap shrinks for incomes above about $500,000 but never below $10,000. Married filing separately gets half. With the higher cap, SALT and mortgage interest together push more high-tax-state homeowners past the standard deduction than in 2018–2024.
 
 ## Home Equity Loan Interest: More Limited Than It Used To Be
 
@@ -39,7 +40,7 @@ Discount points paid to lower your mortgage rate are generally deductible in the
 
 ## Check the Math Before Assuming You Should Itemize
 
-Many homeowners assume mortgage interest automatically means itemizing wins — but with a doubled standard deduction since 2018, that's no longer guaranteed. Add up your actual mortgage interest, SALT (capped at $10,000), and charitable giving before deciding.
+Many homeowners assume mortgage interest automatically means itemizing wins — but with a doubled standard deduction since 2018, that's no longer guaranteed. Add up your actual mortgage interest, SALT (capped at $40,000 for 2025, $40,400 for 2026), and charitable giving before deciding.
 
 ## Use Our Calculator
 

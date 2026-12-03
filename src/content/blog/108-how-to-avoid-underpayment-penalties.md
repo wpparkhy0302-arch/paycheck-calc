@@ -1,6 +1,6 @@
 ---
 title: "How to Avoid Underpayment Penalties"
-description: "How to Avoid Underpayment Penalties — a practical guide for US taxpayers in 2025."
+description: "It's possible to receive a tax refund and still owe an underpayment penalty — the penalty isn't about whether you owed money at filing, it's about whether…"
 pubDate: 2026-06-22
 tags: ["penalties","withholding"]
 ---

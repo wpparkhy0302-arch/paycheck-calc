@@ -1,6 +1,6 @@
 ---
 title: "Foreign Tax Credit: Avoiding Double Taxation"
-description: "Foreign Tax Credit: Avoiding Double Taxation — eligibility, amounts, and how to claim this valuable tax credit."
+description: "If you're a US citizen or resident with income from a foreign source — a job abroad, foreign investments, or a foreign pension — you may owe tax to both…"
 pubDate: 2026-07-05
 tags: ["foreign income","credits"]
 ---

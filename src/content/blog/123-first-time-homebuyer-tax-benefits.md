@@ -1,7 +1,8 @@
 ---
 title: "First-Time Homebuyer Tax Benefits and Deductions"
-description: "First-Time Homebuyer Tax Benefits and Deductions — actionable strategies to keep more of your paycheck."
+description: "Despite the name recognition from a temporary 2008-2010 program, there is currently no federal first-time homebuyer tax credit on the books. The benefits…"
 pubDate: 2026-06-25
+updatedDate: 2026-12-03
 tags: ["homebuyer","deductions"]
 ---
 
@@ -15,7 +16,7 @@ If you're a first-time homebuyer (defined by the IRS as not having owned a princ
 
 ## Mortgage Interest and Property Tax Still Apply
 
-As a new homeowner, you gain access to the same mortgage interest deduction (up to $750,000 of acquisition debt) and property tax deduction (within the $10,000 SALT cap) available to any homeowner — but remember these only matter if your itemized total exceeds the standard deduction.
+As a new homeowner, you gain access to the same mortgage interest deduction (up to $750,000 of acquisition debt) and property tax deduction (within the SALT cap — $40,000 for 2025, $40,400 for 2026) available to any homeowner — but remember these only matter if your itemized total exceeds the standard deduction.
 
 ## Mortgage Credit Certificates (State-Level)
 

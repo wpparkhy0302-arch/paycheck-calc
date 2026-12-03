@@ -1,6 +1,6 @@
 ---
 title: "How Capital Gains Tax Works: Short-Term vs Long-Term"
-description: "How Capital Gains Tax Works: Short-Term vs Long-Term — how retirement accounts and investments affect your tax bill."
+description: "The entire capital gains tax system hinges on one question: did you hold the asset for more than one year before selling? That one fact determines whether…"
 pubDate: 2026-06-28
 tags: ["capital gains","investing"]
 ---

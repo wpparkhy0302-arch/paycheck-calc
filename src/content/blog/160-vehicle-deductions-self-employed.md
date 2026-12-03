@@ -1,6 +1,6 @@
 ---
 title: "Vehicle Deductions for Self-Employed Workers"
-description: "Vehicle Deductions for Self-Employed Workers — a guide for freelancers, consultants, and self-employed workers."
+description: "Self-employed workers who use a vehicle for business purposes — client visits, supply runs, deliveries, driving between job sites — can deduct the…"
 pubDate: 2026-07-02
 tags: ["vehicle","deductions"]
 ---

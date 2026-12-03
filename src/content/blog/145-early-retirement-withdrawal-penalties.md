@@ -1,6 +1,6 @@
 ---
 title: "Early Retirement Account Withdrawal Penalties (and Exceptions)"
-description: "Early Retirement Account Withdrawal Penalties (and Exceptions) — how retirement accounts and investments affect your tax bill."
+description: "Withdraw money from a Traditional 401(k) or IRA before age 59½, and you'll generally owe both ordinary income tax and a 10% early withdrawal penalty on…"
 pubDate: 2026-06-29
 tags: ["early withdrawal","retirement"]
 ---

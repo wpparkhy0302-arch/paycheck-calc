@@ -2,6 +2,7 @@
 title: "Federal Tax Credits vs. Tax Deductions: What's the Difference?"
 description: "Tax credits reduce your tax bill dollar-for-dollar. Deductions reduce taxable income. Learn which is more valuable and how both work."
 pubDate: 2026-06-11
+updatedDate: 2026-12-03
 tags: ["tax credits","deductions","federal tax"]
 ---
 
@@ -41,7 +42,7 @@ A $1,000 deduction saves a 22% bracket taxpayer $220. A $1,000 tax credit saves 
 
 | Deduction | Who Benefits Most |
 |---|---|
-| Standard Deduction ($14,600) | Most filers |
+| Standard Deduction ($16,100 single, 2026) | Most filers |
 | 401(k) contributions (up to $23,000) | All workers |
 | HSA contributions (up to $4,150) | HDHP enrollees |
 | Student loan interest (up to $2,500) | Recent graduates |

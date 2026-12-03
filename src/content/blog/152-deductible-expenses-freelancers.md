@@ -1,6 +1,6 @@
 ---
 title: "Top Deductible Expenses for Freelancers and Consultants"
-description: "Top Deductible Expenses for Freelancers and Consultants — a guide for freelancers, consultants, and self-employed workers."
+description: "For a freelancer, a deductible expense doesn't just reduce income tax — it reduces the income subject to the 15.3% self-employment tax too. A $1,000…"
 pubDate: 2026-07-01
 tags: ["freelance","deductions"]
 ---

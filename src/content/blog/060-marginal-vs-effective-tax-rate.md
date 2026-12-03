@@ -2,6 +2,7 @@
 title: "Marginal Tax Rate vs. Effective Tax Rate: Key Differences"
 description: "Most people confuse their tax bracket with what they actually pay. Learn the difference between marginal and effective tax rates with clear examples."
 pubDate: 2026-06-12
+updatedDate: 2026-12-03
 tags: ["tax brackets","effective rate","federal tax"]
 ---
 
@@ -13,7 +14,7 @@ tags: ["tax brackets","effective rate","federal tax"]
 
 Your marginal rate is the rate that applies to your **next dollar** of income — the rate of your highest bracket reached.
 
-Example: A single filer with $60,000 taxable income is in the **22% bracket** (which starts at $47,150). But only the income between $47,150 and $60,000 ($12,850) is taxed at 22%.
+Example: A single filer with $60,000 of taxable income in 2026 is in the **22% bracket** (which starts at $50,400). But only the income between $50,400 and $60,000 ($9,600) is taxed at 22%.
 
 ## Effective Tax Rate
 
@@ -24,14 +25,14 @@ It's always lower than your marginal rate because lower income is taxed at lower
 
 ## Side-by-Side Example
 
-Single filer, $75,000 gross salary, $14,600 standard deduction:
-- **Taxable income**: $60,400
-- 10% on $0–$11,600 = $1,160
-- 12% on $11,601–$47,150 = $4,266
-- 22% on $47,151–$60,400 = $2,915
-- **Total federal tax: $8,341**
+Single filer, $75,000 gross salary, 2026 standard deduction of $16,100:
+- **Taxable income**: $58,900
+- 10% on the first $12,400 = $1,240
+- 12% on $12,400–$50,400 = $4,560
+- 22% on $50,400–$58,900 = $1,870
+- **Total federal tax: $7,670**
 - **Marginal rate: 22%**
-- **Effective rate: 11.1%** ($8,341 ÷ $75,000)
+- **Effective rate: 10.2%** ($7,670 ÷ $75,000)
 
 ## Why It Matters
 
