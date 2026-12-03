@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout
   title="About PaycheckCalc"
-  description="Learn about PaycheckCalc — a free, accurate US paycheck and salary calculator for all 50 states."
+  description="Who builds PaycheckCalc, where its tax figures come from, and how the calculator and guides are checked and updated."
 >
   <div class="page-hero">
     <div class="container">
@@ -15,50 +15,55 @@ import Layout from '../layouts/Layout.astro';
 
   <div class="page-body">
     <div class="prose">
-      <h2>Our Mission</h2>
+      <h2>What this site is</h2>
       <p>
-        PaycheckCalc was built with one goal: give every American worker a fast, accurate way to understand
-        their take-home pay. Too many people are surprised on payday because they don't know how federal taxes,
-        state taxes, Social Security, and Medicare interact to reduce their gross paycheck.
-      </p>
-      <p>
-        We believe financial clarity is a right, not a privilege. Whether you're negotiating a new salary,
-        deciding whether to take a job in another state, or just trying to budget for the month — you deserve
-        accurate numbers, for free.
+        PaycheckCalc is a free take-home pay calculator for US W-2 employees, plus a library of guides that explain
+        each line of a pay stub: federal withholding, state income tax, Social Security, Medicare, and the pre-tax
+        deductions that change them. No sign-up, no email gate, and nothing you type is sent to a server — the
+        calculation runs in your browser.
       </p>
 
-      <h2>What We Calculate</h2>
+      <h2>Who writes and maintains it</h2>
+      <p>
+        The calculator and the articles are written and maintained by <strong>Jinsoo Park</strong>, an independent
+        developer and personal-finance writer. I am not a CPA or an enrolled agent, and nothing here is individual
+        tax advice. What I do is read the primary sources — IRS revenue procedures and publications, Social Security
+        Administration releases, and state revenue department tables — turn them into code and plain-English
+        explanations, and show the arithmetic so you can check it.
+      </p>
+      <p>
+        The site has no relationship with any tax-preparation company, payroll provider, or bank, and no article is
+        paid for by a third party. The site is supported by advertising.
+      </p>
+
+      <h2>What the calculator does (2026)</h2>
       <ul>
-        <li><strong>Federal Income Tax</strong> — using the official 2024 IRS tax brackets and standard deductions</li>
-        <li><strong>State Income Tax</strong> — accurate rates and brackets for all 50 states</li>
-        <li><strong>Social Security</strong> — 6.2% on wages up to the $168,600 wage base</li>
-        <li><strong>Medicare</strong> — 1.45% on all wages (plus 0.9% additional Medicare surtax on high earners)</li>
-        <li><strong>Child Tax Credit</strong> — $2,000 per qualifying dependent, reducing federal tax liability</li>
+        <li><strong>Federal income tax</strong> — 2026 IRS brackets and standard deduction ($16,100 single / $32,200 married filing jointly), from Rev. Proc. 2025-32</li>
+        <li><strong>Child Tax Credit</strong> — $2,200 per qualifying child under 17</li>
+        <li><strong>Social Security</strong> — 6.2% up to the 2026 wage base of $184,500 (SSA)</li>
+        <li><strong>Medicare</strong> — 1.45% on all wages, plus 0.9% on wages above $200,000</li>
+        <li><strong>State income tax</strong> — each state's brackets or flat rate and standard deduction</li>
       </ul>
+      <p>The exact formulas, data years and known limitations are on the <a href="/methodology">methodology page</a>.</p>
 
-      <h2>Who Built This?</h2>
+      <h2>How content is checked</h2>
       <p>
-        PaycheckCalc is an independent project built by developers who were tired of clunky, ad-heavy
-        paycheck calculators that required creating an account just to get a number. We keep it simple,
-        accurate, and free.
+        Every article cites the rule it describes and is re-checked when the IRS or SSA publishes new annual figures
+        (usually October–November). When a law changes mid-year — as the One Big Beautiful Bill Act did in July 2025 —
+        affected articles are updated and show an "Updated" date. In December 2026 the site was audited: outdated
+        2025 figures were corrected, guides on expired credits were removed, and 50 thin state pages were retired.
+        Details are in the <a href="/editorial-policy">editorial policy</a>.
       </p>
 
-      <h2>Data Sources</h2>
+      <h2>Important disclaimer</h2>
       <p>
-        Our tax rates are sourced from the IRS and state Department of Revenue publications for tax year 2024.
-        We update our data each year to reflect new brackets, standard deductions, and FICA wage bases.
-      </p>
-
-      <h2>Important Disclaimer</h2>
-      <p>
-        PaycheckCalc is designed for <strong>informational and educational purposes only</strong>. The results
-        are estimates and do not account for local/city taxes, state SDI/SUI contributions, pre-tax deductions
-        (401k, HSA, FSA, health insurance premiums), or post-tax deductions. For precise tax advice, please
-        consult a licensed tax professional.
+        Results are estimates for educational purposes. They do not include local/city income taxes, state
+        disability or paid-leave payroll taxes, or your specific pre-tax benefit elections. For decisions that
+        matter, confirm with your payroll department, the <a href="https://www.irs.gov/individuals/tax-withholding-estimator" rel="noopener">IRS Tax Withholding Estimator</a>, or a licensed tax professional.
       </p>
 
       <div class="contact-cta">
-        <p>Have a question or found an error? <a href="/contact">Contact us</a> and we'll get back to you.</p>
+        <p>Spotted an error or an outdated number? Email <a href="mailto:wpparkhy0302@gmail.com">wpparkhy0302@gmail.com</a> — corrections are usually made within a few days.</p>
       </div>
     </div>
   </div>

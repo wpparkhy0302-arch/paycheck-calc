@@ -1,7 +1,8 @@
 ---
 title: "How to File Taxes as a Single Parent"
-description: "How to File Taxes as a Single Parent — a practical guide for US taxpayers in 2025."
+description: "Filing as a single parent involves navigating several overlapping tax benefits at once — filing status, the Child Tax Credit, the Child and Dependent Care…"
 pubDate: 2026-06-19
+updatedDate: 2026-12-03
 tags: ["single parent","filing"]
 ---
 
@@ -11,11 +12,11 @@ Filing as a single parent involves navigating several overlapping tax benefits a
 
 ## Step One: Confirm Your Filing Status
 
-Most single parents qualify for **Head of Household**, not Single, as long as they pay more than half the cost of keeping up a home and a qualifying child lives with them more than half the year. HOH's $22,500 standard deduction (2025) versus Single's $15,000 is the single biggest lever available before credits even enter the picture.
+Most single parents qualify for **Head of Household**, not Single, as long as they pay more than half the cost of keeping up a home and a qualifying child lives with them more than half the year. HOH's $23,625 standard deduction (2025; $24,150 for 2026) versus Single's $15,750 is the single biggest lever available before credits even enter the picture.
 
 ## The Child Tax Credit
 
-Worth up to **$2,000 per qualifying child** under age 17, with up to $1,700 refundable per child as the Additional Child Tax Credit even if you owe no tax. Phases out starting at $200,000 of AGI for Head of Household/Single filers — well above most single-parent incomes, so most qualify for the full amount.
+Worth up to **$2,200 per qualifying child** under age 17, with up to $1,700 refundable per child as the Additional Child Tax Credit even if you owe no tax. Phases out starting at $200,000 of AGI for Head of Household/Single filers — well above most single-parent incomes, so most qualify for the full amount.
 
 ## Child and Dependent Care Credit
 
@@ -31,7 +32,7 @@ A single parent, Head of Household, with one 8-year-old child, earning $42,000 a
 
 | Benefit | Amount |
 |---|---|
-| Standard deduction | $22,500 |
+| Standard deduction | $23,625 (2025) |
 | Child Tax Credit | $2,000 |
 | Child Care Credit (20% of $3,000 cap) | $600 |
 | EITC (approximate, 1 child) | ~$1,800 |

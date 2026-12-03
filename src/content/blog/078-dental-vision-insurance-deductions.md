@@ -1,6 +1,6 @@
 ---
 title: "Dental and Vision Insurance Payroll Deductions"
-description: "Dental and Vision Insurance Payroll Deductions — everything you need to know about how it works and affects your paycheck."
+description: "Dental and vision coverage is usually the cheapest line item on your pay stub, but it follows the exact same pre-tax mechanics as medical insurance when…"
 pubDate: 2026-06-16
 tags: ["insurance","deductions"]
 ---

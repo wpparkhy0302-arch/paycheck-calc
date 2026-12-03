@@ -1,13 +1,14 @@
 ---
 title: "Charitable Donation Deductions: Maximize Your Impact"
-description: "Charitable Donation Deductions: Maximize Your Impact — actionable strategies to keep more of your paycheck."
+description: "Charitable donations are only deductible if you itemize on Schedule A instead of taking the standard deduction. With the 2025 standard deduction at…"
 pubDate: 2026-06-24
+updatedDate: 2026-12-03
 tags: ["charity","deductions"]
 ---
 
 ## The Deduction Only Helps If You Itemize
 
-Charitable donations are only deductible if you itemize on Schedule A instead of taking the standard deduction. With the 2025 standard deduction at $15,000 (single) or $30,000 (married filing jointly), a modest amount of annual giving often isn't enough on its own to clear that bar — which is why strategy matters more than the raw act of donating.
+Charitable donations are only deductible if you itemize on Schedule A instead of taking the standard deduction. With the 2025 standard deduction at $15,750 (single) or $31,500 (married filing jointly), a modest amount of annual giving often isn't enough on its own to clear that bar — which is why strategy matters more than the raw act of donating.
 
 ## Cash Donations: The Basics
 
@@ -21,7 +22,7 @@ If you've held an investment for more than a year and it's gained value, donatin
 
 ## Bunching Donations to Clear the Standard Deduction
 
-Rather than giving $6,000/year every year (never beating the $15,000 standard deduction as a single filer), bunching three years of giving — $18,000 — into one tax year lets you itemize and exceed the standard deduction that year, then take the standard deduction in the two lighter years.
+Rather than giving $6,000/year every year (never beating the $15,750 standard deduction as a single filer), bunching three years of giving — $18,000 — into one tax year lets you itemize and exceed the standard deduction that year, then take the standard deduction in the two lighter years.
 
 ## Donor-Advised Funds Make Bunching Practical
 

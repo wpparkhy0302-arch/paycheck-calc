@@ -1,6 +1,6 @@
 ---
 title: "Unemployment Income and Federal Taxes"
-description: "Unemployment Income and Federal Taxes — how this life event changes your tax situation and take-home pay."
+description: "If you collected unemployment benefits at any point in 2025, your state workforce agency will issue you a Form 1099-G by January 31 of the following year…"
 pubDate: 2026-07-08
 tags: ["unemployment","income"]
 ---

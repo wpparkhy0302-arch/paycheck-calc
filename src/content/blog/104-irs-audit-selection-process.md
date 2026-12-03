@@ -1,6 +1,6 @@
 ---
 title: "How the IRS Audit Selection Process Works"
-description: "How the IRS Audit Selection Process Works — a practical guide for US taxpayers in 2025."
+description: "The IRS audits a small fraction of individual returns each year, and the process is far more often a mail-based request for documentation than the…"
 pubDate: 2026-06-21
 tags: ["audit","IRS"]
 ---

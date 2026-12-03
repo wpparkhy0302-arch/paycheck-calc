@@ -1,6 +1,6 @@
 ---
 title: "Severance Pay: How It's Taxed"
-description: "Severance Pay: How It's Taxed — everything you need to know about how it works and affects your paycheck."
+description: "Losing a job is stressful enough without a tax surprise. Severance pay is fully taxable as wage income, subject to the same federal income tax, Social…"
 pubDate: 2026-06-18
 tags: ["severance","payroll"]
 ---

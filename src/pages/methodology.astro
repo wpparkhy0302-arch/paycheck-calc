@@ -1,0 +1,89 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Calculator Methodology and Data Sources"
+  description="Exactly how PaycheckCalc estimates take-home pay: the 2026 federal formulas, FICA rules, state tax handling, data sources, and known limitations."
+>
+  <div class="page-hero">
+    <div class="container">
+      <h1>Methodology &amp; Data Sources</h1>
+      <p>The formulas behind every result, and what they leave out.</p>
+    </div>
+  </div>
+  <div class="page-body">
+    <div class="prose">
+      <p><em>Last reviewed: December 3, 2026.</em></p>
+
+      <h2>1. Federal income tax</h2>
+      <p>The calculator treats your salary as annual wages and applies the 2026 rules from IRS Revenue Procedure 2025-32:</p>
+      <ol>
+        <li>Subtract the standard deduction: $16,100 (single) or $32,200 (married filing jointly).</li>
+        <li>Apply the 2026 brackets to what is left. Single: 10% up to $12,400; 12% to $50,400; 22% to $105,700; 24% to $201,775; 32% to $256,225; 35% to $640,600; 37% above. Married filing jointly: 10% up to $24,800; 12% to $100,800; 22% to $211,400; 24% to $403,550; 32% to $512,450; 35% to $768,700; 37% above.</li>
+        <li>Subtract the Child Tax Credit of $2,200 for each dependent you enter, but never below zero.</li>
+      </ol>
+
+      <h2>2. Social Security and Medicare (FICA)</h2>
+      <ul>
+        <li>Social Security: 6.2% of wages up to $184,500, the 2026 wage base announced by the Social Security Administration. Maximum: $11,439.</li>
+        <li>Medicare: 1.45% of all wages, plus the 0.9% Additional Medicare Tax on wages above $200,000 (the threshold employers use for withholding).</li>
+      </ul>
+
+      <h2>3. State income tax</h2>
+      <p>For each state we store either "no tax on wages," a flat rate, or a bracket table, along with a state standard deduction. Nine states — Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming — have no income tax on wages.</p>
+      <p><strong>Known limitation:</strong> the state tables are simplified (no personal exemptions, credits, or local taxes) and were last fully reviewed against 2023–2024 published rates. Several states have cut their rates since then — among them Georgia, Idaho, Indiana, Iowa, Louisiana, Mississippi, Montana, North Carolina and South Carolina — so in those states the estimate will tend to <em>overstate</em> state tax. A full 2026 update of every state is in progress, and this page will list each state's data year when it is complete.</p>
+
+      <h2>4. Pay periods</h2>
+      <p>Annual results are divided by 12 (monthly), 26 (biweekly), 52 (weekly) and 260 (working days).</p>
+
+      <h2>5. Why your pay stub can differ</h2>
+      <ul>
+        <li><strong>Withholding vs. tax:</strong> employers withhold using the IRS percentage-method tables in Publication 15-T and your Form W-4, which approximate — but don't exactly equal — the annual tax computed here.</li>
+        <li><strong>Pre-tax deductions:</strong> 401(k), HSA, FSA and health premiums lower taxable wages and are not entered here.</li>
+        <li><strong>Things not modeled:</strong> head-of-household status, itemized deductions, the new deductions for tips, overtime, car-loan interest and age 65+, local/city income taxes, state disability and paid-leave payroll taxes (for example California SDI or Washington's WA Cares), bonuses and supplemental wages.</li>
+      </ul>
+      <p>For a withholding check that includes those items, use the <a href="https://www.irs.gov/individuals/tax-withholding-estimator" rel="noopener">IRS Tax Withholding Estimator</a>.</p>
+
+      <h2>6. Sources</h2>
+      <ul>
+        <li>IRS, Revenue Procedure 2025-32 and news release IR-2025-103 (2026 brackets, standard deduction, credits)</li>
+        <li>IRS, Publication 15-T (2026), Federal Income Tax Withholding Methods</li>
+        <li>Social Security Administration, 2026 Social Security Changes fact sheet (wage base, FICA rates)</li>
+        <li>State departments of revenue / taxation, published rate schedules</li>
+      </ul>
+
+      <h2>7. Corrections</h2>
+      <p>If a result looks wrong, email <a href="mailto:wpparkhy0302@gmail.com">wpparkhy0302@gmail.com</a> with the salary, state and filing status you entered. Confirmed errors are fixed and noted here.</p>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, #1a56db 0%, #1447c0 100%);
+    color: #fff;
+    padding: 48px 20px 44px;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
+  .page-hero p  { opacity: .88; font-size: 1rem; }
+
+  .page-body { padding-top: 48px; padding-bottom: 64px; }
+
+  .prose h2 { font-size: 1.2rem; font-weight: 700; margin: 32px 0 12px; color: #111827; }
+  .prose p  { color: #374151; line-height: 1.75; margin-bottom: 16px; }
+  .prose ul { margin: 0 0 16px 24px; }
+  .prose li { color: #374151; line-height: 1.75; margin-bottom: 6px; }
+  .prose strong { color: #111827; }
+  .prose a { color: #1a56db; }
+
+  .contact-cta {
+    margin-top: 36px;
+    padding: 20px 24px;
+    background: #e8f0fe;
+    border-radius: 10px;
+    border-left: 4px solid #1a56db;
+  }
+  .contact-cta p { margin: 0; }
+</style>

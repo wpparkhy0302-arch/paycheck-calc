@@ -1,6 +1,6 @@
 ---
 title: "How to Use IRS Free File in 2025"
-description: "How to Use IRS Free File in 2025 — a practical guide for US taxpayers in 2025."
+description: "For the 2025 tax year, IRS Free File is available to taxpayers with Adjusted Gross Income of $84,000 or less (threshold adjusts slightly year to year)."
 pubDate: 2026-06-20
 tags: ["free file","filing"]
 ---

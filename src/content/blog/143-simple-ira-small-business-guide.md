@@ -1,6 +1,6 @@
 ---
 title: "SIMPLE IRA: Small Business Retirement Plan Guide"
-description: "SIMPLE IRA: Small Business Retirement Plan Guide — how retirement accounts and investments affect your tax bill."
+description: "A SIMPLE IRA (Savings Incentive Match Plan for Employees) is designed for small businesses with 100 or fewer employees. It allows employees to defer part…"
 pubDate: 2026-06-29
 tags: ["SIMPLE IRA","small business"]
 ---

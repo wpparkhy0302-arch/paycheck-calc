@@ -1,6 +1,6 @@
 ---
 title: "Mileage Rate vs Actual Expenses: Which Deduction Is Larger?"
-description: "Mileage Rate vs Actual Expenses: Which Deduction Is Larger? — a guide for freelancers, consultants, and self-employed workers."
+description: "Once you know your vehicle is used for business, the next decision is how to deduct it. The standard mileage rate and the actual expense method can…"
 pubDate: 2026-07-03
 tags: ["mileage","deductions"]
 ---

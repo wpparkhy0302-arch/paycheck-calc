@@ -1,6 +1,6 @@
 ---
 title: "Selling a Home: Capital Gains Exclusion Rules"
-description: "Selling a Home: Capital Gains Exclusion Rules — how this life event changes your tax situation and take-home pay."
+description: "Thanks to Section 121 of the tax code, selling your primary residence is one of the most tax-advantaged transactions available to ordinary households …"
 pubDate: 2026-07-07
 tags: ["home sale","capital gains"]
 ---

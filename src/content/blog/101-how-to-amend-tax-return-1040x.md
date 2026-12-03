@@ -1,6 +1,6 @@
 ---
 title: "How to Amend Your Tax Return (Form 1040-X)"
-description: "How to Amend Your Tax Return (Form 1040-X) — a practical guide for US taxpayers in 2025."
+description: "Discovering an error after you've already filed doesn't mean refiling from scratch. Form 1040-X, Amended U.S. Individual Income Tax Return, lets you…"
 pubDate: 2026-06-21
 tags: ["amended return","filing"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Getting Divorced: Tax Implications You Need to Know"
-description: "Getting Divorced: Tax Implications You Need to Know — how this life event changes your tax situation and take-home pay."
+description: "Like marriage, divorce is judged on a single snapshot: your marital status on December 31. If your divorce is finalized by that date, you file as Single…"
 pubDate: 2026-07-07
 tags: ["divorce","life events"]
 ---

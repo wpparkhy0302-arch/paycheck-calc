@@ -8,8 +8,8 @@ const stateList = Object.entries(STATE_TAX)
 ---
 
 <Layout
-  title="US Paycheck Calculator — Free Take-Home Pay Estimator 2025"
-  description="Calculate your exact US take-home pay after federal tax, state tax, Social Security, and Medicare. Updated 2025 tax rates for all 50 states."
+  title="US Paycheck Calculator — Free Take-Home Pay Estimator (2026)"
+  description="Calculate your exact US take-home pay after federal tax, state tax, Social Security, and Medicare. Uses 2026 IRS brackets, standard deductions and the 2026 Social Security wage base."
 >
 
   <!-- ── Hero ─────────────────────────────────────────────────────────────── -->
@@ -18,7 +18,7 @@ const stateList = Object.entries(STATE_TAX)
       <h1>US Paycheck Calculator</h1>
       <p class="hero-sub">
         Calculate your exact take-home pay after federal&nbsp;tax, state&nbsp;tax,
-        Social&nbsp;Security, and Medicare — all 50&nbsp;states, 2025 rates.
+        Social&nbsp;Security, and Medicare — 2026 federal rates, all 50&nbsp;states.
       </p>
     </div>
   </section>
@@ -88,7 +88,7 @@ const stateList = Object.entries(STATE_TAX)
         </button>
 
         <p class="disclaimer">
-          Based on 2025 federal and state tax rates. Does not include local taxes or pre-tax benefit deductions.
+          Federal: 2026 IRS rates. State: see <a href="/methodology">methodology</a> for each state's data year. Does not include local taxes or pre-tax benefit deductions.
         </p>
       </div>
 
@@ -188,17 +188,17 @@ const stateList = Object.entries(STATE_TAX)
         <div class="info-card">
           <div class="info-icon">🏛️</div>
           <h3>Federal Income Tax</h3>
-          <p>Uses the official 2025 progressive tax brackets after subtracting the standard deduction ($15,000 single / $30,000 married). Child Tax Credit ($2,000 per dependent) reduces your liability directly.</p>
+          <p>Uses the 2026 IRS brackets (Rev. Proc. 2025-32) after subtracting the standard deduction ($16,100 single / $32,200 married filing jointly). The Child Tax Credit ($2,200 per qualifying child under 17) reduces the tax directly.</p>
         </div>
         <div class="info-card">
           <div class="info-icon">🗺️</div>
           <h3>State Income Tax</h3>
-          <p>Every state has different rules — from zero income tax (Texas, Florida, Nevada…) to progressive systems up to 13.3% (California). All 50 states use accurate 2025 rates.</p>
+          <p>Every state has different rules — from no tax on wages (Texas, Florida, Nevada…) to progressive systems topping out at 13.3% (California). State brackets come from each state's published tables; the <a href="/methodology">methodology page</a> lists what is and isn't modeled.</p>
         </div>
         <div class="info-card">
           <div class="info-icon">🔒</div>
           <h3>FICA Taxes</h3>
-          <p>Social Security is 6.2% on the first $176,100 of wages (2025 wage base). Medicare is 1.45% on all wages, plus an additional 0.9% on income over $200,000 (single).</p>
+          <p>Social Security is 6.2% on the first $184,500 of wages (2026 wage base, per SSA). Medicare is 1.45% on all wages, plus an additional 0.9% on wages over $200,000.</p>
         </div>
         <div class="info-card">
           <div class="info-icon">💰</div>
@@ -209,6 +209,29 @@ const stateList = Object.entries(STATE_TAX)
     </div>
   </section>
 
+  <!-- ── Worked example ───────────────────────────────────────────────────── -->
+  <section class="info-section">
+    <div class="container prose-block">
+      <h2 class="section-title">Worked Example: $75,000 Salary, Single, Texas (2026)</h2>
+      <p>The calculator does the steps below for any salary. We picked Texas because it has no state income tax, so every number comes from federal rules you can check yourself.</p>
+      <table class="example-table">
+        <thead><tr><th>Step</th><th>Calculation</th><th>Annual amount</th></tr></thead>
+        <tbody>
+          <tr><td>Gross salary</td><td>—</td><td>$75,000.00</td></tr>
+          <tr><td>Taxable income</td><td>$75,000 − $16,100 standard deduction</td><td>$58,900.00</td></tr>
+          <tr><td>Federal tax, 10% bracket</td><td>10% × $12,400</td><td>$1,240.00</td></tr>
+          <tr><td>Federal tax, 12% bracket</td><td>12% × ($50,400 − $12,400)</td><td>$4,560.00</td></tr>
+          <tr><td>Federal tax, 22% bracket</td><td>22% × ($58,900 − $50,400)</td><td>$1,870.00</td></tr>
+          <tr><td>Social Security</td><td>6.2% × $75,000</td><td>$4,650.00</td></tr>
+          <tr><td>Medicare</td><td>1.45% × $75,000</td><td>$1,087.50</td></tr>
+          <tr class="total-row"><td>Take-home pay</td><td>$75,000 − $13,407.50</td><td>$61,592.50</td></tr>
+        </tbody>
+      </table>
+      <p>That is about <strong>$2,368.94 every two weeks</strong> (÷ 26). The marginal rate is 22%, but the effective federal income tax rate is only 10.2% ($7,670 ÷ $75,000), because the first dollars are taxed at 10% and 12%. If the same person is married filing jointly with two children under 17, federal income tax falls to $240 a year: $42,800 of taxable income produces $4,640 of tax, and two $2,200 Child Tax Credits take away $4,400.</p>
+      <p>A line-by-line walk-through, including what changes with a 401(k) contribution, is in <a href="/blog/how-your-paycheck-is-calculated-2026">How Your Paycheck Is Calculated (2026)</a>. What changed on 2026 paychecks, including the new tips and overtime deductions, is in <a href="/blog/2026-paycheck-changes">2026 Paycheck Changes</a>.</p>
+    </div>
+  </section>
+
   <!-- ── FAQ ──────────────────────────────────────────────────────────────── -->
   <section class="faq-section">
     <div class="container">
@@ -216,23 +239,23 @@ const stateList = Object.entries(STATE_TAX)
       <div class="faq-list">
         <details class="faq-item">
           <summary>How accurate is this paycheck calculator?</summary>
-          <p>This calculator uses official 2025 federal and state income tax brackets and standard deductions. It provides a close estimate for W-2 employees using standard deductions. It does not account for local/city taxes, state SDI, or pre-tax benefit deductions like 401(k) or health insurance premiums.</p>
+          <p>It is an annual estimate for a W-2 employee taking the standard deduction. Federal figures are 2026 IRS numbers. Your actual paycheck can differ by a few dollars per period because employers use the IRS withholding tables in Publication 15-T rather than an annual calculation, and because this tool does not include local/city taxes, state disability insurance (SDI), or pre-tax deductions like 401(k) and health premiums. Read the full <a href="/methodology">methodology</a>.</p>
         </details>
         <details class="faq-item">
           <summary>Which states have no income tax?</summary>
           <p>Nine states levy no state income tax on wages: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, and Wyoming.</p>
         </details>
         <details class="faq-item">
-          <summary>What is the 2025 standard deduction?</summary>
-          <p>The 2025 federal standard deduction is <strong>$15,000</strong> for single filers and <strong>$30,000</strong> for married filing jointly — up slightly from 2024 due to inflation adjustments.</p>
+          <summary>What is the 2026 standard deduction?</summary>
+          <p>For tax year 2026 it is <strong>$16,100</strong> for single filers, <strong>$32,200</strong> for married filing jointly and <strong>$24,150</strong> for head of household (IRS Rev. Proc. 2025-32). For 2025 the amounts were $15,750 / $31,500 / $23,625 after the One Big Beautiful Bill Act raised them mid-year.</p>
         </details>
         <details class="faq-item">
           <summary>What is FICA tax?</summary>
-          <p>FICA consists of Social Security (6.2% on wages up to $176,100 in 2025) and Medicare (1.45% on all wages). Your employer matches these — so the government receives 12.4% + 2.9% total.</p>
+          <p>FICA is Social Security (6.2% on wages up to $184,500 in 2026) plus Medicare (1.45% on all wages). Your employer pays a matching 7.65%. The maximum employee Social Security tax for 2026 is $11,439.</p>
         </details>
         <details class="faq-item">
           <summary>How do dependents affect my taxes?</summary>
-          <p>Qualifying children under age 17 are eligible for the Child Tax Credit of up to $2,000 each. This directly reduces your federal tax liability (not just taxable income), giving you a larger paycheck.</p>
+          <p>Each qualifying child under 17 can bring a Child Tax Credit of up to $2,200. A credit reduces the tax itself rather than taxable income, so it is worth more than a deduction of the same size. On your W-4 you claim it in Step 3.</p>
         </details>
         <details class="faq-item">
           <summary>What is the difference between marginal and effective tax rate?</summary>
@@ -246,6 +269,13 @@ const stateList = Object.entries(STATE_TAX)
 
 <!-- ─────────────────────────────────────────────────────────────────────────── -->
 <style>
+  .prose-block { max-width: 820px; }
+  .prose-block p { margin: 14px 0; color: #374151; }
+  .example-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.95rem; }
+  .example-table th, .example-table td { border: 1px solid #e5e7eb; padding: 9px 12px; text-align: left; }
+  .example-table th { background: #f3f4f6; }
+  .example-table td:last-child { text-align: right; white-space: nowrap; }
+  .example-table .total-row td { font-weight: 700; background: #e8f0fe; }
   /* ── Hero ─────────────────────────────────────────── */
   .hero {
     background: linear-gradient(135deg, #1a56db 0%, #1447c0 100%);

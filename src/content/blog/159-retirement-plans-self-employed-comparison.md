@@ -1,6 +1,6 @@
 ---
 title: "Retirement Plans for Self-Employed: Solo 401k vs SEP IRA"
-description: "Retirement Plans for Self-Employed: Solo 401k vs SEP IRA — a guide for freelancers, consultants, and self-employed workers."
+description: "A W-2 employee is capped at $23,500 in 401(k) contributions for 2025. A self-employed person, because they're both 'employee' and 'employer' of their own…"
 pubDate: 2026-07-02
 tags: ["Solo 401k","SEP IRA"]
 ---

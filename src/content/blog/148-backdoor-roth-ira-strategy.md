@@ -1,6 +1,6 @@
 ---
 title: "Backdoor Roth IRA: Is It Right for High Earners?"
-description: "Backdoor Roth IRA: Is It Right for High Earners? — how retirement accounts and investments affect your tax bill."
+description: "Roth IRAs phase out at higher income levels — above certain thresholds, you can't contribute directly at all. The 'backdoor Roth' is a legal workaround…"
 pubDate: 2026-06-30
 tags: ["Roth IRA","high income"]
 ---

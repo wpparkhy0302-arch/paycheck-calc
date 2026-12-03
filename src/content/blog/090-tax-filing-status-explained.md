@@ -1,7 +1,8 @@
 ---
 title: "Tax Filing Status Explained: Single, Married, Head of Household"
-description: "Tax Filing Status Explained: Single, Married, Head of Household — a practical guide for US taxpayers in 2025."
+description: "Your filing status isn't just a checkbox at the top of Form 1040 — it determines your standard deduction, which tax brackets apply to your income, your…"
 pubDate: 2026-06-18
+updatedDate: 2026-12-03
 tags: ["filing status","federal tax"]
 ---
 
@@ -11,13 +12,13 @@ Your filing status isn't just a checkbox at the top of Form 1040 — it determin
 
 ## The Five Filing Statuses
 
-**Single** — You're unmarried, divorced, or legally separated as of December 31, and don't qualify for Head of Household. 2025 standard deduction: $15,000.
+**Single** — You're unmarried, divorced, or legally separated as of December 31, and don't qualify for Head of Household. 2025 standard deduction: $15,750 ($16,100 for 2026).
 
-**Married Filing Jointly (MFJ)** — You and your spouse combine income, deductions, and credits on one return. Almost always the cheapest option for married couples. 2025 standard deduction: $30,000.
+**Married Filing Jointly (MFJ)** — You and your spouse combine income, deductions, and credits on one return. Almost always the cheapest option for married couples. 2025 standard deduction: $31,500 ($32,200 for 2026).
 
-**Married Filing Separately (MFS)** — Each spouse files their own return. Rarely beneficial on net, but useful in specific situations like income-driven student loan repayment or separating liability. Standard deduction: $15,000, and many credits (Earned Income Credit, education credits) are disallowed entirely.
+**Married Filing Separately (MFS)** — Each spouse files their own return. Rarely beneficial on net, but useful in specific situations like income-driven student loan repayment or separating liability. Standard deduction: $15,750 for 2025 ($16,100 for 2026), and many credits (Earned Income Credit, education credits) are disallowed entirely.
 
-**Head of Household (HOH)** — For unmarried taxpayers who paid more than half the cost of keeping up a home for a qualifying child or relative. Wider brackets and a bigger standard deduction than Single: $22,500 in 2025.
+**Head of Household (HOH)** — For unmarried taxpayers who paid more than half the cost of keeping up a home for a qualifying child or relative. Wider brackets and a bigger standard deduction than Single: $23,625 in 2025 ($24,150 for 2026).
 
 **Qualifying Surviving Spouse** — Available for up to two years after a spouse's death if you have a dependent child, letting you use MFJ brackets while filing as unmarried.
 
@@ -28,8 +29,8 @@ Your marital status is locked in as of **December 31** of the tax year — even 
 ## A Worked Comparison
 
 A single parent earning $58,000 with one qualifying child:
-- As **Single**: taxable income = $58,000 − $15,000 = $43,000, landing partly in the 22% bracket
-- As **Head of Household**: taxable income = $58,000 − $22,500 = $35,500, with more of that income taxed at 10–12% before reaching 22%
+- As **Single**: taxable income = $58,000 − $15,750 = $42,250 (2025), taxed at 10% and 12%
+- As **Head of Household**: taxable income = $58,000 − $23,625 = $34,375, and the HOH 10% bracket is wider (up to $17,000 instead of $11,925), so more of it is taxed at 10%
 
 The HOH status alone can save this filer several hundred dollars, separate from any Child Tax Credit.
 
@@ -37,7 +38,7 @@ The HOH status alone can save this filer several hundred dollars, separate from 
 
 | Factor | MFJ | MFS |
 |---|---|---|
-| Standard deduction | $30,000 combined | $15,000 each |
+| Standard deduction (2025) | $31,500 combined | $15,750 each |
 | EITC / education credits | Allowed | Disallowed |
 | Liability for spouse's tax debts | Shared | Separated |
 | Student loan income-driven plans | Combined income used | Often lower payment |

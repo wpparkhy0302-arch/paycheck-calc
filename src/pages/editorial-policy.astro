@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Editorial Policy"
+  description="How PaycheckCalc researches, writes, fact-checks and updates its paycheck and tax guides, and how advertising is kept separate from content."
+>
+  <div class="page-hero">
+    <div class="container">
+      <h1>Editorial Policy</h1>
+      <p>How our guides are researched, checked and kept current.</p>
+    </div>
+  </div>
+  <div class="page-body">
+    <div class="prose">
+      <h2>Sources first</h2>
+      <p>Every number in a guide — a bracket, a limit, a wage base, a phaseout — must trace back to a primary source: the Internal Revenue Code, an IRS revenue procedure, publication or form instruction, a Social Security Administration release, or a state revenue department. News coverage is used only to find those sources, not as a source itself.</p>
+
+      <h2>Show the math</h2>
+      <p>Where a guide gives a dollar result, it shows the calculation so readers can check it. Worked examples are recomputed with the same code the calculator uses.</p>
+
+      <h2>Tax year labels</h2>
+      <p>Tax figures change every year. Each guide says which tax year its figures belong to. When a figure is for an earlier year, we say so rather than presenting it as current.</p>
+
+      <h2>Updates and corrections</h2>
+      <ul>
+        <li>Annual figures are reviewed when the IRS and SSA release them, usually in October and November.</li>
+        <li>Mid-year law changes trigger a review of every affected guide. Updated articles show an "Updated" date next to the original publication date.</li>
+        <li>Guides about provisions that have expired are removed or rewritten, not left online.</li>
+        <li>Reader-reported errors are checked and, if confirmed, corrected — usually within a few days.</li>
+      </ul>
+      <p><strong>December 2026 review:</strong> corrected 2025 standard deduction, Child Tax Credit, SALT cap and EITC figures changed by the One Big Beautiful Bill Act and later IRS releases; rewrote the overtime and tips sections; removed guides on expired clean-vehicle and home-energy credits and on topics unrelated to paychecks; retired 50 templated state pages in favor of the calculator.</p>
+
+      <h2>Use of AI tools</h2>
+      <p>Drafting and editing tools, including AI writing assistants, may be used. A person checks every figure against the sources above before publication and is responsible for what is published.</p>
+
+      <h2>Independence and advertising</h2>
+      <p>PaycheckCalc is supported by display advertising. Advertisers have no say in what we write, we don't accept paid articles, and we don't recommend specific tax software or financial products in exchange for payment.</p>
+
+      <h2>Not individual advice</h2>
+      <p>Guides explain general rules. Your situation may differ; for decisions with real money at stake, check with your payroll department or a licensed tax professional.</p>
+
+      <p>Questions about this policy: <a href="mailto:wpparkhy0302@gmail.com">wpparkhy0302@gmail.com</a>.</p>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, #1a56db 0%, #1447c0 100%);
+    color: #fff;
+    padding: 48px 20px 44px;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
+  .page-hero p  { opacity: .88; font-size: 1rem; }
+
+  .page-body { padding-top: 48px; padding-bottom: 64px; }
+
+  .prose h2 { font-size: 1.2rem; font-weight: 700; margin: 32px 0 12px; color: #111827; }
+  .prose p  { color: #374151; line-height: 1.75; margin-bottom: 16px; }
+  .prose ul { margin: 0 0 16px 24px; }
+  .prose li { color: #374151; line-height: 1.75; margin-bottom: 6px; }
+  .prose strong { color: #111827; }
+  .prose a { color: #1a56db; }
+
+  .contact-cta {
+    margin-top: 36px;
+    padding: 20px 24px;
+    background: #e8f0fe;
+    border-radius: 10px;
+    border-left: 4px solid #1a56db;
+  }
+  .contact-cta p { margin: 0; }
+</style>

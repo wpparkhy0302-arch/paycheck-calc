@@ -1,6 +1,6 @@
 ---
 title: "Pre-Tax vs Post-Tax Deductions: What's the Difference"
-description: "Pre-Tax vs Post-Tax Deductions: What's the Difference — everything you need to know about how it works and affects your paycheck."
+description: "A pre-tax deduction reduces the income your taxes are calculated on; a post-tax deduction comes out of money that has already been taxed. The order…"
 pubDate: 2026-06-15
 tags: ["deductions","payroll"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Modified Adjusted Gross Income (MAGI) Explained"
-description: "Modified Adjusted Gross Income (MAGI) Explained — a practical guide for US taxpayers in 2025."
+description: "Modified Adjusted Gross Income (MAGI) doesn't appear anywhere on Form 1040 as a single line — yet it determines whether you can deduct IRA contributions…"
 pubDate: 2026-06-20
 tags: ["MAGI","income"]
 ---

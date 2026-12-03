@@ -1,6 +1,6 @@
 ---
 title: "Union Dues and Professional Dues Deductions"
-description: "Union Dues and Professional Dues Deductions — everything you need to know about how it works and affects your paycheck."
+description: "Union dues and professional membership fees are almost always deducted directly from your paycheck for convenience — but how they're taxed has shifted…"
 pubDate: 2026-06-17
 tags: ["union","deductions"]
 ---

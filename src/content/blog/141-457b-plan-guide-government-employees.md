@@ -1,6 +1,6 @@
 ---
 title: "457(b) Plans: Tax Guide for Government Employees"
-description: "457(b) Plans: Tax Guide for Government Employees — how retirement accounts and investments affect your tax bill."
+description: "A 457(b) plan is offered primarily by state and local government employers (and certain nonprofit organizations, in a less common 'non-governmental'…"
 pubDate: 2026-06-29
 tags: ["457b","government"]
 ---

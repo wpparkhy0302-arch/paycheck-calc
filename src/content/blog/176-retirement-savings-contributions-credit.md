@@ -1,6 +1,6 @@
 ---
 title: "Retirement Savings Contributions Credit (Form 8880)"
-description: "Retirement Savings Contributions Credit (Form 8880) — eligibility, amounts, and how to claim this valuable tax credit."
+description: "The Saver's Credit is simple in concept — a percentage of your retirement contributions back as a tax credit — but Form 8880 is where the actual mechanics…"
 pubDate: 2026-07-06
 tags: ["Saver's Credit","retirement"]
 ---
