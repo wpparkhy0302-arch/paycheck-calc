@@ -1,7 +1,8 @@
 ---
 title: "Overtime Pay and How It Is Taxed"
-description: "Overtime Pay and How It Is Taxed — everything you need to know about how it works and affects your paycheck."
+description: "A common myth is that overtime pay is taxed at a special, higher rate. It isn't. Overtime wages are taxed exactly the same as regular wages — the…"
 pubDate: 2026-06-17
+updatedDate: 2026-12-03
 tags: ["overtime","payroll"]
 ---
 
@@ -35,12 +36,20 @@ Social Security (6.2%, up to the wage base) and Medicare (1.45%) apply to overti
 
 Only the *additional* income is taxed at your marginal rate for that income level — it doesn't retroactively raise the rate on your regular wages. US brackets are marginal, not "all income taxed at the top rate reached."
 
-## A Note on the "No Tax on Overtime" Proposal
+## The "No Tax on Overtime" Deduction (2025–2028)
 
-Various federal proposals to exempt overtime pay from income tax have been discussed in recent years; as of the 2025 tax year, standard federal withholding rules still apply to overtime unless specific legislation changes that for your filing year — always verify current law before assuming an exemption applies.
+The One Big Beautiful Bill Act created a federal income tax deduction for qualified overtime, available for tax years 2025 through 2028. The details matter, because the headline oversells it:
+
+- **Only the premium counts.** In time-and-a-half pay, the deduction covers the "half" — the extra 0.5× required by the FLSA — not the whole overtime check. In the example above, that is $100 of the $300 (10 hours × $10 premium).
+- **Annual cap:** $12,500, or $25,000 on a joint return.
+- **Income phaseout:** the cap shrinks by $100 for every $1,000 of modified AGI above $150,000 ($300,000 joint).
+- **FICA still applies.** Social Security and Medicare are withheld on all overtime pay as before; the deduction only lowers federal income tax.
+- **You claim it on your return**, whether or not you itemize. Married couples must file jointly to take it.
+
+Payroll does not stop withholding on overtime by itself. If you expect a large deduction for 2026, you can account for it on the **2026 Form W-4**: the Step 4(b) Deductions Worksheet now has a line for qualified overtime, which lowers withholding during the year instead of giving it back as a refund. Many state income taxes do not follow this federal deduction.
 
 ## Use Our Calculator
 
 See how a specific overtime paycheck is taxed using our free [US Paycheck Calculator](/).
 
-*Figures reflect 2025 tax year rules. Tax laws change — verify with the IRS, your plan administrator, or a tax professional.*
+*Figures reflect 2025–2026 federal rules. Tax laws change — verify with the IRS, your plan administrator, or a tax professional.*

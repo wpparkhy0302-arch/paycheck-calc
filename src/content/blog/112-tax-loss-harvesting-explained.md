@@ -1,6 +1,6 @@
 ---
 title: "Tax Loss Harvesting Explained Simply"
-description: "Tax Loss Harvesting Explained Simply — actionable strategies to keep more of your paycheck."
+description: "Tax loss harvesting means deliberately selling an investment that's lost value so you can use that loss to offset gains — or even a slice of your ordinary…"
 pubDate: 2026-06-23
 tags: ["investing","strategy"]
 ---

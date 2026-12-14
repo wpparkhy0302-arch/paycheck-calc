@@ -1,6 +1,6 @@
 ---
 title: "403(b) Plans: Tax Guide for Non-Profit Employees"
-description: "403(b) Plans: Tax Guide for Non-Profit Employees — how retirement accounts and investments affect your tax bill."
+description: "A 403(b) plan is the retirement plan equivalent of a 401(k), but offered by public schools, universities, hospitals, churches, and other 501(c)(3)…"
 pubDate: 2026-06-28
 tags: ["403b","nonprofit"]
 ---

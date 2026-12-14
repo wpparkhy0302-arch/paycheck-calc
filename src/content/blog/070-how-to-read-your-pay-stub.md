@@ -1,7 +1,8 @@
 ---
 title: "How to Read Your Pay Stub"
-description: "How to Read Your Pay Stub — everything you need to know about how it works and affects your paycheck."
+description: "Most workers glance at the deposit amount and ignore the rest of the pay stub — but that document is the only itemized record of exactly what was withheld…"
 pubDate: 2026-06-14
+updatedDate: 2026-12-03
 tags: ["pay stub","payroll"]
 ---
 
@@ -20,7 +21,7 @@ Most workers glance at the deposit amount and ignore the rest of the pay stub �
 | Line Item | What It Funds |
 |---|---|
 | Federal Income Tax | IRS, based on your W-4 |
-| Social Security (OASDI) | 6.2% up to the $176,100 wage base (2025) |
+| Social Security (OASDI) | 6.2% up to the wage base ($184,500 for 2026; $176,100 for 2025) |
 | Medicare | 1.45% on all wages, no cap |
 | State Income Tax | Your state's revenue department (if applicable) |
 | Local/City Tax | Some cities and counties |

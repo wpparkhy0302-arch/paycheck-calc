@@ -1,13 +1,14 @@
 ---
 title: "Buying Your First Home: Tax Deductions Guide"
-description: "Buying Your First Home: Tax Deductions Guide — how this life event changes your tax situation and take-home pay."
+description: "Renters get the standard deduction and little else related to housing. Homeowners unlock an entirely different set of deductions — but with the 2025…"
 pubDate: 2026-07-07
+updatedDate: 2026-12-03
 tags: ["homebuyer","deductions"]
 ---
 
 ## Homeownership Changes What You Can Deduct
 
-Renters get the standard deduction and little else related to housing. Homeowners unlock an entirely different set of deductions — but with the 2025 standard deduction at $15,000 (single) / $30,000 (married), many new homeowners find they still don't benefit from itemizing until their mortgage is large enough.
+Renters get the standard deduction and little else related to housing. Homeowners unlock an entirely different set of deductions — but with the 2025 standard deduction at $15,750 (single) / $31,500 (married), many new homeowners find they still don't benefit from itemizing until their mortgage is large enough.
 
 ## Mortgage Interest Deduction
 
@@ -25,15 +26,15 @@ If you paid "points" to lower your interest rate at closing, those points are ge
 
 | Filing Status | 2025 Standard Deduction | You'd Need Itemized Deductions Above |
 |---|---|---|
-| Single | $15,000 | $15,000 |
-| Married Filing Jointly | $30,000 | $30,000 |
-| Head of Household | $22,500 | $22,500 |
+| Single | $15,750 | $15,750 |
+| Married Filing Jointly | $31,500 | $31,500 |
+| Head of Household | $23,625 | $23,625 |
 
 Run the math: mortgage interest + property taxes + charitable giving + any other itemized items. Only itemize if that total exceeds your standard deduction.
 
 ## Example
 
-A married couple buys a $400,000 home with a 7% mortgage rate and a $320,000 loan. In year one, they pay roughly $22,000 in mortgage interest and $6,000 in property taxes — $28,000 combined. That's **below** their $30,000 standard deduction, so they take the standard deduction and get no additional tax benefit from the mortgage in year one, even though they technically qualify for the deductions.
+A married couple buys a $400,000 home with a 7% mortgage rate and a $320,000 loan. In year one, they pay roughly $22,000 in mortgage interest and $6,000 in property taxes — $28,000 combined. That's **below** their $31,500 standard deduction, so they take the standard deduction and get no additional tax benefit from the mortgage in year one, even though they technically qualify for the deductions.
 
 ## First-Time Homebuyer Programs
 

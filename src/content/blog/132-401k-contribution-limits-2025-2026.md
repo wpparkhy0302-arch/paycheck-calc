@@ -1,6 +1,6 @@
 ---
 title: "401(k) Contribution Limits for 2025 and 2026"
-description: "401(k) Contribution Limits for 2025 and 2026 — how retirement accounts and investments affect your tax bill."
+description: "The IRS adjusts 401(k) limits annually for inflation. For 2025, the employee elective deferral limit is $23,500 — up from $23,000 in 2024. This is the…"
 pubDate: 2026-06-27
 tags: ["401k","limits"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Deductible Business Expenses for Employees"
-description: "Deductible Business Expenses for Employees — actionable strategies to keep more of your paycheck."
+description: "Before 2018, W-2 employees could deduct unreimbursed job expenses — uniforms, tools, home office costs — as a miscellaneous itemized deduction. The Tax…"
 pubDate: 2026-06-23
 tags: ["deductions","employees"]
 ---

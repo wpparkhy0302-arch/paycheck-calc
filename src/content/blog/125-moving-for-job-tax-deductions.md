@@ -1,6 +1,6 @@
 ---
 title: "Relocation for a Job: Which Moving Costs Are Deductible"
-description: "Relocation for a Job: Which Moving Costs Are Deductible — actionable strategies to keep more of your paycheck."
+description: "For decades, moving expenses for a new job were deductible for anyone relocating a sufficient distance. The Tax Cuts and Jobs Act suspended this deduction…"
 pubDate: 2026-06-25
 tags: ["moving","deductions"]
 ---

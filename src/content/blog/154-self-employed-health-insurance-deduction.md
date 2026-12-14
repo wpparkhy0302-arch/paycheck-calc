@@ -1,6 +1,6 @@
 ---
 title: "Self-Employed Health Insurance Deduction: How It Works"
-description: "Self-Employed Health Insurance Deduction: How It Works — a guide for freelancers, consultants, and self-employed workers."
+description: "Self-employed workers who pay for their own health insurance can deduct 100% of their premiums as an above-the-line adjustment — meaning you don't need to…"
 pubDate: 2026-07-01
 tags: ["health insurance","self-employed"]
 ---

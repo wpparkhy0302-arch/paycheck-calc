@@ -1,6 +1,6 @@
 ---
 title: "Taxable vs Tax-Advantaged Investment Accounts"
-description: "Taxable vs Tax-Advantaged Investment Accounts — how retirement accounts and investments affect your tax bill."
+description: "Every investment account you hold falls into one of three tax categories: taxable, tax-deferred, or tax-free. Understanding which bucket your money sits…"
 pubDate: 2026-06-28
 tags: ["investing","accounts"]
 ---

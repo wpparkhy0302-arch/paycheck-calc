@@ -1,6 +1,6 @@
 ---
 title: "Saver's Credit: Retirement Contribution Tax Credit"
-description: "Saver's Credit: Retirement Contribution Tax Credit — eligibility, amounts, and how to claim this valuable tax credit."
+description: "The Saver's Credit (formally the Retirement Savings Contributions Credit) is one of the most overlooked tax breaks for low- and moderate-income workers."
 pubDate: 2026-07-04
 tags: ["Saver's Credit","retirement"]
 ---

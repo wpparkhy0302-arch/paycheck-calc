@@ -1,6 +1,6 @@
 ---
 title: "How to Avoid Tax Bracket Creep"
-description: "How to Avoid Tax Bracket Creep — actionable strategies to keep more of your paycheck."
+description: "'Bracket creep' refers to two separate phenomena that both deserve attention: pure inflationary bracket creep (your pay rises with inflation but brackets…"
 pubDate: 2026-06-26
 tags: ["brackets","strategy"]
 ---

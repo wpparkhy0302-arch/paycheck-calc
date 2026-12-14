@@ -1,6 +1,6 @@
 ---
 title: "Health Savings Account (HSA): The Ultimate Tax Guide"
-description: "Health Savings Account (HSA): The Ultimate Tax Guide — everything you need to know about how it works and affects your paycheck."
+description: "A Health Savings Account (HSA) is the rare account that is tax-free going in, tax-free growing, and tax-free coming out (for qualified medical expenses) …"
 pubDate: 2026-06-16
 tags: ["HSA","savings"]
 ---

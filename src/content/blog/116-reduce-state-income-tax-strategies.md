@@ -1,6 +1,6 @@
 ---
 title: "Legal Strategies to Reduce Your State Income Tax"
-description: "Legal Strategies to Reduce Your State Income Tax — actionable strategies to keep more of your paycheck."
+description: "Federal tax planning revolves around deductions, credits, and account types that work the same way nationwide. State tax planning is far more situational…"
 pubDate: 2026-06-24
 tags: ["state tax","strategy"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Social Security Benefits: Are They Taxable?"
-description: "Social Security Benefits: Are They Taxable? — how this life event changes your tax situation and take-home pay."
+description: "A common myth is that Social Security retirement benefits are either fully tax-free or fully taxable. In reality, the taxable portion is calculated on a…"
 pubDate: 2026-07-09
 tags: ["Social Security","retirement"]
 ---

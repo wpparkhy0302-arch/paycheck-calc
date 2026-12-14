@@ -1,6 +1,6 @@
 ---
 title: "Required Minimum Distributions (RMDs): When and How Much"
-description: "Required Minimum Distributions (RMDs): When and How Much — how retirement accounts and investments affect your tax bill."
+description: "Traditional retirement accounts let your money grow tax-deferred for decades — but the IRS eventually wants its tax revenue. Required Minimum…"
 pubDate: 2026-06-29
 tags: ["RMDs","retirement"]
 ---

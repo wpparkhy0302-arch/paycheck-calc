@@ -1,7 +1,8 @@
 ---
 title: "Having a Baby: Tax Benefits and W-4 Changes"
-description: "Having a Baby: Tax Benefits and W-4 Changes — how this life event changes your tax situation and take-home pay."
+description: "A new baby is the single life event that unlocks the most tax benefits at once. Here's exactly what changes and what paperwork it requires."
 pubDate: 2026-07-07
+updatedDate: 2026-12-03
 tags: ["baby","dependents"]
 ---
 
@@ -15,7 +16,7 @@ You can't claim a child as a dependent without a valid **Social Security Number 
 
 ## The Child Tax Credit
 
-For 2025, the Child Tax Credit is worth up to **$2,000 per qualifying child under age 17**, with up to $1,700 potentially refundable (paid even if you owe no tax) as the Additional Child Tax Credit. The credit phases out starting at $200,000 of income for single filers and $400,000 for married filing jointly — most working families receive the full amount.
+For 2025, the Child Tax Credit is worth up to **$2,200 per qualifying child under age 17** (the One Big Beautiful Bill Act raised it from $2,000), with up to $1,700 potentially refundable (paid even if you owe no tax) as the Additional Child Tax Credit. The credit phases out starting at $200,000 of income for single filers and $400,000 for married filing jointly — most working families receive the full amount.
 
 ## Updating Your W-4
 
@@ -34,11 +35,11 @@ You generally cannot double-dip — expenses run through an FSA can't also be cl
 
 ## Filing Status Changes
 
-If you're unmarried and the child lives with you more than half the year, you may qualify for **Head of Household** status, which has a larger standard deduction ($22,500 in 2025) and more favorable brackets than filing Single.
+If you're unmarried and the child lives with you more than half the year, you may qualify for **Head of Household** status, which has a larger standard deduction ($23,625 in 2025, $24,150 in 2026) and more favorable brackets than filing Single.
 
 ## Example
 
-A married couple with a baby born in November 2025 still gets the **full** $2,000 Child Tax Credit for the year — there's no proration based on the child's birth month. If their combined income is $90,000, updating their W-4 to reflect Step 3 could increase their combined take-home pay by roughly $150–$165 per month, rather than receiving it as a lump sum refund the following spring.
+A married couple with a baby born in November 2025 still gets the **full** $2,200 Child Tax Credit for the year — there's no proration based on the child's birth month. If their combined income is $90,000, updating their W-4 to reflect Step 3 could increase their combined take-home pay by roughly $150–$165 per month, rather than receiving it as a lump sum refund the following spring.
 
 ## Other Benefits to Check
 

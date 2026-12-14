@@ -1,6 +1,6 @@
 ---
 title: "How 401(k) Pre-Tax Contributions Reduce Your Taxes"
-description: "How 401(k) Pre-Tax Contributions Reduce Your Taxes — how retirement accounts and investments affect your tax bill."
+description: "When you contribute to a traditional 401(k), your employer deducts the contribution from your paycheck before federal (and in most states, state) income…"
 pubDate: 2026-06-26
 tags: ["401k","retirement"]
 ---

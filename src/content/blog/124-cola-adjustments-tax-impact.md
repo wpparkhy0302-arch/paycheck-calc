@@ -1,6 +1,6 @@
 ---
 title: "How Cost-of-Living Adjustments Affect Your Taxes"
-description: "How Cost-of-Living Adjustments Affect Your Taxes — actionable strategies to keep more of your paycheck."
+description: "A Cost-of-Living Adjustment (COLA) increases wages or benefits to keep pace with inflation, but it's still ordinary taxable income. The confusion most…"
 pubDate: 2026-06-25
 tags: ["COLA","inflation"]
 ---

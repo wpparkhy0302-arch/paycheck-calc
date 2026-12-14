@@ -1,6 +1,6 @@
 ---
 title: "Business Travel Expenses: What Self-Employed Workers Can Deduct"
-description: "Business Travel Expenses: What Self-Employed Workers Can Deduct — a guide for freelancers, consultants, and self-employed workers."
+description: "When self-employment takes you away from your 'tax home' — generally, the city or area where your main place of business is located — a specific set of…"
 pubDate: 2026-07-03
 tags: ["travel","deductions"]
 ---

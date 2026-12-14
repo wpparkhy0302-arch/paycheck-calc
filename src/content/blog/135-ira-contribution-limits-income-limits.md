@@ -1,6 +1,6 @@
 ---
 title: "IRA Contribution Limits and Income Phaseouts for 2025"
-description: "IRA Contribution Limits and Income Phaseouts for 2025 — how retirement accounts and investments affect your tax bill."
+description: "For 2025, you can contribute up to $7,000 to IRAs (Traditional and Roth combined) if you're under 50, or $8,000 if you're 50 or older. This limit applies…"
 pubDate: 2026-06-27
 tags: ["IRA","limits"]
 ---

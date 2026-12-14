@@ -1,0 +1,704 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/001-alabama-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/001-alabama-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/002-alaska-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/002-alaska-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/003-arizona-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/003-arizona-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/004-arkansas-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/004-arkansas-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/005-california-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/005-california-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/006-colorado-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/006-colorado-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/007-connecticut-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/007-connecticut-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/008-delaware-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/008-delaware-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/009-florida-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/009-florida-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/010-georgia-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/010-georgia-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/011-hawaii-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/011-hawaii-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/012-idaho-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/012-idaho-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/013-illinois-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/013-illinois-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/014-indiana-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/014-indiana-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/015-iowa-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/015-iowa-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/016-kansas-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/016-kansas-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/017-kentucky-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/017-kentucky-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/018-louisiana-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/018-louisiana-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/019-maine-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/019-maine-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/020-maryland-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/020-maryland-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/021-massachusetts-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/021-massachusetts-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/022-michigan-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/022-michigan-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/023-minnesota-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/023-minnesota-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/024-mississippi-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/024-mississippi-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/025-missouri-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/025-missouri-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/026-montana-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/026-montana-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/027-nebraska-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/027-nebraska-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/028-nevada-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/028-nevada-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/029-new-hampshire-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/029-new-hampshire-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/030-new-jersey-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/030-new-jersey-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/031-new-mexico-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/031-new-mexico-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/032-new-york-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/032-new-york-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/033-north-carolina-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/033-north-carolina-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/034-north-dakota-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/034-north-dakota-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/035-ohio-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/035-ohio-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/036-oklahoma-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/036-oklahoma-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/037-oregon-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/037-oregon-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/038-pennsylvania-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/038-pennsylvania-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/039-rhode-island-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/039-rhode-island-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/040-south-carolina-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/040-south-carolina-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/041-south-dakota-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/041-south-dakota-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/042-tennessee-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/042-tennessee-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/043-texas-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/043-texas-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/044-utah-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/044-utah-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/045-vermont-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/045-vermont-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/046-virginia-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/046-virginia-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/047-washington-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/047-washington-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/048-west-virginia-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/048-west-virginia-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/049-wisconsin-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/049-wisconsin-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/050-wyoming-state-income-tax-guide",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/050-wyoming-state-income-tax-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/121-energy-efficiency-tax-credits-2025",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/121-energy-efficiency-tax-credits-2025/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/149-net-unrealized-appreciation-nua-strategy",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/149-net-unrealized-appreciation-nua-strategy/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/172-residential-clean-energy-credit",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/172-residential-clean-energy-credit/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/173-work-opportunity-tax-credit-wotc",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/173-work-opportunity-tax-credit-wotc/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/177-plug-in-electric-vehicle-credit",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/177-plug-in-electric-vehicle-credit/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/179-new-markets-tax-credit",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/179-new-markets-tax-credit/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/122-electric-vehicle-tax-credit-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/122-electric-vehicle-tax-credit-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/164-section-179-deduction-equipment",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/164-section-179-deduction-equipment/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/174-research-development-tax-credit",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/174-research-development-tax-credit/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/178-low-income-housing-tax-credit",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/178-low-income-housing-tax-credit/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/194-estate-tax-who-pays-how-much",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/194-estate-tax-who-pays-how-much/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/197-death-and-taxes-estate-planning",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/197-death-and-taxes-estate-planning/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/063-child-tax-credit-2025-guide",
+      "destination": "/blog/165-child-tax-credit-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/063-child-tax-credit-2025-guide/",
+      "destination": "/blog/165-child-tax-credit-complete-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/107-estimated-tax-payments-guide",
+      "destination": "/blog/151-quarterly-estimated-taxes-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/107-estimated-tax-payments-guide/",
+      "destination": "/blog/151-quarterly-estimated-taxes-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/064-home-office-deduction-2025",
+      "destination": "/blog/153-home-office-deduction-self-employed",
+      "permanent": true
+    },
+    {
+      "source": "/blog/064-home-office-deduction-2025/",
+      "destination": "/blog/153-home-office-deduction-self-employed",
+      "permanent": true
+    },
+    {
+      "source": "/blog/169-lifetime-learning-credit-guide",
+      "destination": "/blog/068-education-tax-credits-american-opportunity-lifetime-learning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/169-lifetime-learning-credit-guide/",
+      "destination": "/blog/068-education-tax-credits-american-opportunity-lifetime-learning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/168-american-opportunity-credit-college",
+      "destination": "/blog/068-education-tax-credits-american-opportunity-lifetime-learning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/168-american-opportunity-credit-college/",
+      "destination": "/blog/068-education-tax-credits-american-opportunity-lifetime-learning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/167-adoption-tax-credit-2025",
+      "destination": "/blog/183-adopting-child-tax-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/blog/167-adoption-tax-credit-2025/",
+      "destination": "/blog/183-adopting-child-tax-benefits",
+      "permanent": true
+    },
+    {
+      "source": "/blog/051-federal-income-tax-brackets-2025",
+      "destination": "/blog/2026-paycheck-changes",
+      "permanent": true
+    },
+    {
+      "source": "/blog/051-federal-income-tax-brackets-2025/",
+      "destination": "/blog/2026-paycheck-changes",
+      "permanent": true
+    },
+    {
+      "source": "/blog/053-standard-deduction-guide-2025",
+      "destination": "/blog/2026-paycheck-changes",
+      "permanent": true
+    },
+    {
+      "source": "/blog/053-standard-deduction-guide-2025/",
+      "destination": "/blog/2026-paycheck-changes",
+      "permanent": true
+    }
+  ]
+}

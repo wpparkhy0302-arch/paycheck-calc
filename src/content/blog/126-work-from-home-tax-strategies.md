@@ -1,6 +1,6 @@
 ---
 title: "Work-from-Home Tax Strategies for 2025"
-description: "Work-from-Home Tax Strategies for 2025 — actionable strategies to keep more of your paycheck."
+description: "If you're a remote employee receiving a W-2, the home office deduction was suspended for your situation by the same 2018 law that eliminated unreimbursed…"
 pubDate: 2026-06-26
 tags: ["remote work","strategy"]
 ---

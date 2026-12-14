@@ -1,6 +1,6 @@
 ---
 title: "Your Tax Timeline: Key Milestones From Birth to Retirement"
-description: "Your Tax Timeline: Key Milestones From Birth to Retirement — how this life event changes your tax situation and take-home pay."
+description: "Taxes don't just happen in April — they're tied to specific ages and life stages, many with deadlines you can plan for years in advance. Here's the…"
 pubDate: 2026-07-10
 tags: ["life events","planning"]
 ---

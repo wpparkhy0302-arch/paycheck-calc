@@ -1,7 +1,8 @@
 ---
 title: "Understanding Your W-2 Form"
-description: "A complete guide to every box on your W-2 wage statement — what each number means and how to use it when filing your taxes."
+description: "Form W-2 (Wage and Tax Statement) is issued by your employer by January 31 each year. It reports your annual wages and the taxes withheld. You need it to…"
 pubDate: 2026-06-12
+updatedDate: 2026-12-03
 tags: ["w-2","payroll","filing"]
 ---
 
@@ -18,7 +19,7 @@ Your taxable wages. This is gross pay *minus* pre-tax deductions (401k, HSA, FSA
 Total federal income tax your employer sent to the IRS. If this exceeds your actual tax liability, you get a refund.
 
 **Box 3 — Social Security Wages**
-Wages subject to Social Security tax. Includes income up to the $176,100 2025 wage base. Does NOT subtract 401(k) contributions (they're still subject to FICA).
+Wages subject to Social Security tax. Includes income up to the wage base ($176,100 for 2025, $184,500 for 2026). Does NOT subtract 401(k) contributions (they're still subject to FICA).
 
 **Box 4 — Social Security Tax Withheld**
 Should be exactly 6.2% of Box 3 (up to $10,453.20 max).

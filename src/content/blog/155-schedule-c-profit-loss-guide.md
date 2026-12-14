@@ -1,6 +1,6 @@
 ---
 title: "Schedule C: How to Report Business Profit and Loss"
-description: "Schedule C: How to Report Business Profit and Loss — a guide for freelancers, consultants, and self-employed workers."
+description: "If you earned money freelancing, consulting, driving for a rideshare app, or running any unincorporated business in 2025, Schedule C (Form 1040) — 'Profit…"
 pubDate: 2026-07-01
 tags: ["Schedule C","self-employed"]
 ---

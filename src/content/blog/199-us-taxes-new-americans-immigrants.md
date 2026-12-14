@@ -1,7 +1,8 @@
 ---
 title: "US Taxes for New Americans and Immigrants: Complete Guide"
-description: "US Taxes for New Americans and Immigrants: Complete Guide — how this life event changes your tax situation and take-home pay."
+description: "Immigration status and tax residency are not the same thing. You can be a tax resident without a green card, and the rules that determine this matter…"
 pubDate: 2026-07-10
+updatedDate: 2026-12-03
 tags: ["immigrants","federal tax"]
 ---
 
@@ -43,7 +44,7 @@ If you maintain foreign bank accounts or financial assets from your home country
 
 ## Example
 
-A software engineer arrives on an H-1B visa in March 2025 and remains in the U.S. the rest of the year — well over the 183-day weighted threshold for the Substantial Presence Test. She's treated as a U.S. tax resident for the full year, files a standard Form 1040, claims the $15,000 standard deduction, and reports only her U.S. wage income (she has no foreign income to report).
+A software engineer arrives on an H-1B visa in March 2025 and remains in the U.S. the rest of the year — well over the 183-day weighted threshold for the Substantial Presence Test. She's treated as a U.S. tax resident for the full year, files a standard Form 1040, claims the $15,750 standard deduction, and reports only her U.S. wage income (she has no foreign income to report).
 
 ## Use Our Calculator
 

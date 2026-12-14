@@ -1,7 +1,8 @@
 ---
 title: "Starting a New Job: Tax Steps to Take Immediately"
-description: "Starting a New Job: Tax Steps to Take Immediately — how this life event changes your tax situation and take-home pay."
+description: "Starting a new job involves a stack of forms that feel routine but actually set your tax trajectory for the entire year. Getting them right the first time…"
 pubDate: 2026-07-08
+updatedDate: 2026-12-03
 tags: ["new job","payroll"]
 ---
 
@@ -15,7 +16,7 @@ Your **Form W-4** tells your new employer how much federal income tax to withhol
 
 - **Step 1**: Name, address, filing status
 - **Step 2**: Check this box (or use the worksheet) if you have more than one job, or your spouse works — skipping this is the #1 cause of under-withholding for dual-income households
-- **Step 3**: Enter $2,000 per qualifying child if you have dependents
+- **Step 3**: Enter $2,200 per qualifying child under 17 if you have dependents
 - **Step 4(c)**: Add extra withholding per paycheck if you want a cushion (e.g., if you have freelance income on the side)
 
 ## Form I-9 and State Withholding Forms
@@ -31,7 +32,7 @@ Your first pay stub should show:
 | Gross pay | Matches your agreed salary ÷ pay periods |
 | Federal withholding | Roughly matches your bracket based on annualized income |
 | State withholding | Present if your state has income tax |
-| Social Security (6.2%) | Capped at $176,100 of wages for 2025 |
+| Social Security (6.2%) | Capped at $184,500 of wages for 2026 |
 | Medicare (1.45%) | No wage cap |
 
 ## If You Switched Jobs Mid-Year

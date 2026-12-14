@@ -1,7 +1,8 @@
 ---
 title: "Self-Employment Tax: Rates, Calculation, and Deduction"
-description: "Self-Employment Tax: Rates, Calculation, and Deduction — a guide for freelancers, consultants, and self-employed workers."
+description: "When you work for an employer, your paycheck shows Social Security and Medicare taxes split between you and your employer — 7.65% each. When you're…"
 pubDate: 2026-06-30
+updatedDate: 2026-12-03
 tags: ["self-employed","FICA"]
 ---
 
@@ -15,11 +16,11 @@ SE tax is **15.3%** total, made up of two pieces:
 
 | Component | Rate | Wage Base |
 |---|---|---|
-| Social Security | 12.4% | First $176,100 of net SE income (2025) |
+| Social Security | 12.4% | First $184,500 of net SE income (2026; $176,100 in 2025) |
 | Medicare | 2.9% | No cap — applies to all net SE income |
 | Additional Medicare Tax | 0.9% | Net SE income above $200,000 (single) / $250,000 (MFJ) |
 
-Once your net self-employment income crosses $176,100, the Social Security portion stops, leaving just the 2.9% Medicare rate (plus the 0.9% surtax if you're above the higher thresholds).
+Once your net self-employment income crosses the wage base ($184,500 for 2026), the Social Security portion stops, leaving just the 2.9% Medicare rate (plus the 0.9% surtax if you're above the higher thresholds).
 
 ## How It's Calculated
 
