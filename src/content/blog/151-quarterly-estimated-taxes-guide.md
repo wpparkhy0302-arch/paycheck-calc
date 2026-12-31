@@ -1,7 +1,8 @@
 ---
 title: "Quarterly Estimated Taxes: A Complete Guide"
-description: "Quarterly Estimated Taxes: A Complete Guide — a guide for freelancers, consultants, and self-employed workers."
+description: "Employees have taxes withheld automatically from every paycheck. Self-employed workers don't have a payroll department doing that for them, so the IRS…"
 pubDate: 2026-07-01
+updatedDate: 2026-12-03
 tags: ["estimated taxes","self-employed"]
 ---
 
@@ -36,7 +37,7 @@ To avoid an underpayment penalty, pay the **smaller** of:
 ## Calculating Your Payment From Scratch
 
 1. Estimate your full-year net self-employment income
-2. Subtract the 92.35% SE-tax adjustment and calculate SE tax (15.3% up to $176,100, 2.9% above)
+2. Subtract the 92.35% SE-tax adjustment and calculate SE tax (15.3% up to the wage base — $184,500 for 2026 — and 2.9% above)
 3. Add estimated federal income tax on your projected taxable income
 4. Add state estimated tax if your state requires it
 5. Divide the total by 4

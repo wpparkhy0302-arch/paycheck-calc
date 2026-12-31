@@ -1,6 +1,6 @@
 ---
 title: "Medicare Tax Explained: Rates, Limits, and Surtax"
-description: "Medicare Tax Explained: Rates, Limits, and Surtax — everything you need to know about how it works and affects your paycheck."
+description: "Unlike Social Security tax, which stops once you hit the annual wage base, Medicare tax applies to every dollar you earn, with no upper limit. This is…"
 pubDate: 2026-06-15
 tags: ["medicare","FICA"]
 ---

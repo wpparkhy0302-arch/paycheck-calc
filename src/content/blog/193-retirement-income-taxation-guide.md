@@ -1,6 +1,6 @@
 ---
 title: "Retirement Income Taxation: Pension, 401k, and More"
-description: "Retirement Income Taxation: Pension, 401k, and More — how this life event changes your tax situation and take-home pay."
+description: "Once you stop working, your income often comes from several sources at once — each taxed under completely different rules. Understanding the mix matters…"
 pubDate: 2026-07-09
 tags: ["retirement income","taxes"]
 ---

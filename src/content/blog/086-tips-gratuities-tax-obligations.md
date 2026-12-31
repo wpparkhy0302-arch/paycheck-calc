@@ -1,7 +1,8 @@
 ---
 title: "Tips and Gratuities: Reporting and Tax Obligations"
-description: "Tips and Gratuities: Reporting and Tax Obligations — everything you need to know about how it works and affects your paycheck."
+description: "Many tipped workers assume cash tips are somehow 'off the books.' They aren't. The IRS treats all tips — cash, credit card, and tips shared through a…"
 pubDate: 2026-06-18
+updatedDate: 2026-12-03
 tags: ["tips","reporting"]
 ---
 
@@ -33,7 +34,15 @@ Employers with more than 10 employees in the food and beverage industry must fil
 
 ## The "No Tax on Tips" Deduction
 
-Recent federal legislation introduced a deduction for a portion of reported tip income for eligible occupations, subject to income limits and a per-year cap — this doesn't exempt tips from Social Security or Medicare, only potentially reduces federal income tax liability. Check current-year IRS guidance, as the rules and eligible occupation list can change.
+The One Big Beautiful Bill Act created a federal income tax deduction for "qualified tips" for tax years 2025 through 2028:
+
+- **Up to $25,000 a year** of qualified tips can be deducted, whether you itemize or not.
+- **Eligible jobs only:** the tips must come from an occupation that customarily received tips before 2025, on a list published by the Treasury Department.
+- **Voluntary tips only:** mandatory service charges added to a bill do not count.
+- **Income phaseout:** the deduction shrinks by $100 for every $1,000 of modified AGI above $150,000 ($300,000 on a joint return). Married couples must file jointly.
+- **FICA is unchanged:** Social Security and Medicare still apply to every reported tip.
+
+Withholding does not change automatically. For 2026 you can enter expected qualified tips on the Step 4(b) Deductions Worksheet of the new Form W-4 to lower federal withholding during the year. Many states do not follow this deduction for state income tax.
 
 ## Penalties for Underreporting
 
@@ -43,4 +52,4 @@ The IRS can assess a penalty equal to **50% of the FICA tax** owed on unreported
 
 Estimate your take-home pay including reported tip income using our free [US Paycheck Calculator](/).
 
-*Figures reflect 2025 tax year rules. Tax laws change — verify with the IRS, your plan administrator, or a tax professional.*
+*Figures reflect 2025–2026 federal rules. Tax laws change — verify with the IRS, your plan administrator, or a tax professional.*

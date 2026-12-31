@@ -1,6 +1,6 @@
 ---
 title: "Sole Proprietorship vs LLC: Tax Differences"
-description: "Sole Proprietorship vs LLC: Tax Differences — a guide for freelancers, consultants, and self-employed workers."
+description: "Many new business owners assume forming an LLC automatically changes how they're taxed. In reality, a single-member LLC is taxed by default exactly like a…"
 pubDate: 2026-07-02
 tags: ["LLC","business structure"]
 ---

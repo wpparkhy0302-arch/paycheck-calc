@@ -1,7 +1,8 @@
 ---
 title: "Should You Itemize or Take the Standard Deduction?"
-description: "Should You Itemize or Take the Standard Deduction? — a practical guide for US taxpayers in 2025."
+description: "Roughly 9 out of 10 taxpayers take the standard deduction rather than itemizing — and for most people, that's the right call. Since the Tax Cuts and Jobs…"
 pubDate: 2026-06-19
+updatedDate: 2026-12-03
 tags: ["itemizing","deductions"]
 ---
 
@@ -13,17 +14,17 @@ Roughly 9 out of 10 taxpayers take the standard deduction rather than itemizing 
 
 | Filing Status | Standard Deduction |
 |---|---|
-| Single | $15,000 |
-| Married Filing Jointly | $30,000 |
-| Head of Household | $22,500 |
-| Married Filing Separately | $15,000 |
+| Single | $15,750 |
+| Married Filing Jointly | $31,500 |
+| Head of Household | $23,625 |
+| Married Filing Separately | $15,750 |
 
 Filers 65 or older, or blind, get an additional $1,550–$1,950 on top of these amounts.
 
 ## What You Can Itemize Instead
 
 Itemized deductions, reported on **Schedule A**, include:
-- **State and local taxes (SALT)** — capped at $10,000 total for income, sales, and property taxes combined
+- **State and local taxes (SALT)** — capped at $40,000 for 2025 and $40,400 for 2026 under the One Big Beautiful Bill Act (it was $10,000 from 2018 through 2024); the cap shrinks for incomes above about $500,000 but never below $10,000
 - **Mortgage interest** on up to $750,000 of acquisition debt
 - **Charitable contributions** — cash gifts up to 60% of AGI, property up to 30%
 - **Unreimbursed medical expenses** exceeding 7.5% of your AGI
@@ -31,13 +32,13 @@ Itemized deductions, reported on **Schedule A**, include:
 
 ## The Math: When Itemizing Wins
 
-Itemizing only helps if your total Schedule A deductions exceed your standard deduction. A homeowner filing Single with $9,000 in mortgage interest, $10,000 in SALT (capped), and $3,000 in charitable gifts totals $22,000 in itemized deductions — well above the $15,000 standard deduction, saving them roughly $1,540 at a 22% marginal rate ($7,000 × 22%).
+Itemizing only helps if your total Schedule A deductions exceed your standard deduction. A homeowner filing Single with $9,000 in mortgage interest, $10,000 in SALT (capped), and $3,000 in charitable gifts totals $22,000 in itemized deductions — well above the $15,750 standard deduction, saving them roughly $1,375 at a 22% marginal rate ($6,250 × 22%).
 
-By contrast, a renter with no mortgage and modest charitable giving of $1,500 has almost no path to beating a $15,000 standard deduction and should simply take it.
+By contrast, a renter with no mortgage and modest charitable giving of $1,500 has almost no path to beating a $15,750 standard deduction and should simply take it.
 
-## The SALT Cap Changed the Calculus
+## The SALT Cap Changed the Calculus — Twice
 
-Before 2018, state income and property taxes were fully deductible, which pushed many middle- and upper-middle-income homeowners into itemizing. The $10,000 SALT cap (unchanged through 2025) means homeowners in high-tax states like New York, New Jersey, and California often hit the cap on SALT alone and need substantial additional mortgage interest or charitable giving to clear the standard deduction threshold.
+Before 2018, state income and property taxes were fully deductible, which pushed many middle- and upper-middle-income homeowners into itemizing. From 2018 through 2024 the cap was $10,000, so homeowners in high-tax states like New York, New Jersey, and California often hit it on SALT alone. Starting with 2025 the cap is $40,000 ($40,400 in 2026), which puts itemizing back in play for many of those households — unless their income is high enough (roughly $500,000+) for the cap to phase back down.
 
 ## "Bunching" Strategy
 

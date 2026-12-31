@@ -1,6 +1,6 @@
 ---
 title: "Employer-Provided Life Insurance and Taxes"
-description: "Employer-Provided Life Insurance and Taxes — everything you need to know about how it works and affects your paycheck."
+description: "Many employees assume employer-provided group life insurance is simply a free perk with no tax consequence. For coverage up to $50,000, that's true. Above…"
 pubDate: 2026-06-16
 tags: ["life insurance","benefits"]
 ---

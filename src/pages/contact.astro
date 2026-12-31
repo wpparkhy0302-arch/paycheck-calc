@@ -16,35 +16,11 @@ import Layout from '../layouts/Layout.astro';
   <div class="page-body">
     <div class="contact-grid">
       <div class="contact-form-wrap">
-        <h2>Send a Message</h2>
-        <form id="contactForm" class="contact-form" novalidate>
-          <div class="field">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
-          </div>
-          <div class="field">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
-          </div>
-          <div class="field">
-            <label for="subject">Subject</label>
-            <select id="subject" name="subject">
-              <option value="tax-error">Tax rate error / inaccuracy</option>
-              <option value="feature">Feature request</option>
-              <option value="bug">Bug report</option>
-              <option value="other">Other question</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind…" required></textarea>
-          </div>
-          <button type="submit" class="submit-btn">Send Message</button>
-          <div id="formSuccess" class="form-success" style="display:none">
-            ✅ Thank you! We'll get back to you within 2 business days.
-          </div>
-        </form>
-      </div>
+          <h2>Email us</h2>
+          <p>The fastest way to reach us is email. Please include the page URL and, for calculator questions, the salary, state and filing status you entered.</p>
+          <p><a class="email-btn" href="mailto:wpparkhy0302@gmail.com?subject=PaycheckCalc%20question">wpparkhy0302@gmail.com</a></p>
+          <p class="note">We read every message and usually reply within 2–3 business days. We can explain how the calculator works or fix an error on the site, but we can't give individual tax advice.</p>
+        </div>
 
       <div class="contact-info">
         <h2>Other Ways to Reach Us</h2>
@@ -152,12 +128,9 @@ import Layout from '../layouts/Layout.astro';
   .info-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 1px; }
   .info-block strong { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 4px; }
   .info-block p { font-size: 0.875rem; color: #6b7280; margin: 0; line-height: 1.6; }
+  .email-btn { display: inline-block; margin: 8px 0 12px; padding: 12px 20px; background: #1a56db; color: #fff !important; border-radius: 8px; font-weight: 600; }
+  .contact-form-wrap .note { font-size: 0.85rem; color: #6b7280; }
+  .contact-form-wrap p { margin-bottom: 10px; }
 </style>
 
-<script>
-  document.getElementById('contactForm')?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    document.getElementById('formSuccess').style.display = 'block';
-    (e.target as HTMLFormElement).reset();
-  });
-</script>
+

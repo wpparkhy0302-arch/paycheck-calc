@@ -1,6 +1,6 @@
 ---
 title: "Stock Options and RSUs: Tax Implications"
-description: "Stock Options and RSUs: Tax Implications — everything you need to know about how it works and affects your paycheck."
+description: "Stock options and RSUs (Restricted Stock Units) are increasingly common parts of total compensation, but each is taxed at a fundamentally different point…"
 pubDate: 2026-06-18
 tags: ["RSU","stock options"]
 ---

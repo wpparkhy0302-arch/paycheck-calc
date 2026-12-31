@@ -1,6 +1,6 @@
 ---
 title: "Child Support Wage Garnishment: A Complete Guide"
-description: "Child Support Wage Garnishment: A Complete Guide — everything you need to know about how it works and affects your paycheck."
+description: "Most wage garnishments are capped at 25% of disposable earnings under federal law — but child support is the exception. Congress intentionally allows…"
 pubDate: 2026-06-17
 tags: ["child support","garnishment"]
 ---

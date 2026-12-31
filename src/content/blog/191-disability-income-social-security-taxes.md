@@ -1,6 +1,6 @@
 ---
 title: "Disability Income and Social Security: Tax Guide"
-description: "Disability Income and Social Security: Tax Guide — how this life event changes your tax situation and take-home pay."
+description: "Disability benefits come from several different sources, and the taxability of each one depends entirely on who paid the premiums — not on the fact that…"
 pubDate: 2026-07-09
 tags: ["disability","Social Security"]
 ---

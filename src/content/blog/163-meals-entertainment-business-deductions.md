@@ -1,6 +1,6 @@
 ---
 title: "Meals and Entertainment Deductions for Business"
-description: "Meals and Entertainment Deductions for Business — a guide for freelancers, consultants, and self-employed workers."
+description: "One of the most commonly misunderstood areas of self-employed deductions: business meals are generally 50% deductible, while entertainment expenses — a…"
 pubDate: 2026-07-03
 tags: ["meals","deductions"]
 ---

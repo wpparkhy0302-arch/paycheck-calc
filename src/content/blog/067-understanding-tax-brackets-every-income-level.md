@@ -1,7 +1,8 @@
 ---
 title: "Understanding Tax Brackets: A Guide for Every Income Level"
-description: "From $25,000 to $500,000 — how much federal income tax does each income level actually pay? Real numbers with all brackets explained."
+description: "The progressive bracket system taxes income in layers. You don't pay your top rate on everything — you pay 10% on the first slice, 12% on the next, and so…"
 pubDate: 2026-06-14
+updatedDate: 2026-12-03
 tags: ["tax brackets","federal tax","income"]
 ---
 
@@ -9,34 +10,34 @@ tags: ["tax brackets","federal tax","income"]
 
 The progressive bracket system taxes income in layers. You don't pay your top rate on everything — you pay 10% on the first slice, 12% on the next, and so on.
 
-## Federal Tax by Income Level (Single, 2025)
+## Federal Tax by Income Level (Single, 2026)
 
-The following uses the 2025 standard deduction of $14,600:
+These examples use the 2026 single brackets and the $16,100 standard deduction (IRS Rev. Proc. 2025-32):
 
 **$30,000 gross salary**
-- Taxable: $15,400
-- Tax: 10% × $11,600 + 12% × $3,800 = $1,616
-- Effective rate: **5.4%**
+- Taxable: $13,900
+- Tax: 10% × $12,400 + 12% × $1,500 = $1,420
+- Effective rate: **4.7%**
 
 **$60,000 gross salary**
-- Taxable: $45,400
-- Tax: $1,160 + 12% × $33,800 = $5,216
-- Effective rate: **8.7%**
+- Taxable: $43,900
+- Tax: $1,240 + 12% × $31,500 = $5,020
+- Effective rate: **8.4%**
 
 **$100,000 gross salary**
-- Taxable: $85,400
-- Tax: $1,160 + $4,266 + 22% × $38,250 = $10,841
-- Effective rate: **10.8%**
+- Taxable: $83,900
+- Tax: $1,240 + $4,560 + 22% × $33,500 = $13,170
+- Effective rate: **13.2%**
 
 **$150,000 gross salary**
-- Taxable: $135,400
-- Tax: $1,160 + $4,266 + $11,638 + 24% × $34,875 = $24,570
-- Effective rate: **16.4%**
+- Taxable: $133,900
+- Tax: $1,240 + $4,560 + $12,166 + 24% × $28,200 = $24,734
+- Effective rate: **16.5%**
 
 **$250,000 gross salary**
-- Taxable: $235,400
-- Tax: ~$52,480
-- Effective rate: **21%**
+- Taxable: $233,900
+- Tax: $1,240 + $4,560 + $12,166 + $23,058 + 32% × $32,125 = $51,304
+- Effective rate: **20.5%**
 
 ## What These Numbers Show
 

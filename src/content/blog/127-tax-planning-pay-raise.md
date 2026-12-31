@@ -1,7 +1,8 @@
 ---
 title: "Tax Planning When You Receive a Pay Raise"
-description: "Tax Planning When You Receive a Pay Raise — actionable strategies to keep more of your paycheck."
+description: "The most persistent tax myth in America is that earning more can leave you with less money after taxes because it pushes you 'into a higher bracket.' This…"
 pubDate: 2026-06-26
+updatedDate: 2026-12-03
 tags: ["salary","strategy"]
 ---
 
@@ -16,7 +17,7 @@ The most persistent tax myth in America is that earning more can leave you with 
 ## What a Raise Actually Changes
 
 - **Marginal tax rate** on the new top slice of income (possibly higher)
-- **Payroll tax status** — if the raise pushes you past the Social Security wage base ($176,100 in 2025), the portion above that is no longer subject to the 6.2% Social Security tax (though Medicare's 1.45%, plus the 0.9% Additional Medicare Tax above $200,000/$250,000 MFJ, keeps applying)
+- **Payroll tax status** — if the raise pushes you past the Social Security wage base ($184,500 in 2026), the portion above that is no longer subject to the 6.2% Social Security tax (though Medicare's 1.45%, plus the 0.9% Additional Medicare Tax above $200,000/$250,000 MFJ, keeps applying)
 - **Credit and deduction phase-outs** — some credits (like the Child Tax Credit's phase-out starting at $200,000 single / $400,000 MFJ) reduce as income rises, independent of brackets
 - **Eligibility for income-capped benefits** — Roth IRA contribution limits phase out above certain MAGI thresholds, and a raise can push you out of eligibility
 

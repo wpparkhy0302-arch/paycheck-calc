@@ -1,6 +1,6 @@
 ---
 title: "Cryptocurrency Taxes: What You Owe in 2025"
-description: "Cryptocurrency Taxes: What You Owe in 2025 — how retirement accounts and investments affect your tax bill."
+description: "This single rule drives almost everything about crypto taxation: every time you sell, trade, or spend cryptocurrency, the IRS treats it as a disposal of…"
 pubDate: 2026-06-28
 tags: ["crypto","investing"]
 ---

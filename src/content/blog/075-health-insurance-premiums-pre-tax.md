@@ -1,6 +1,6 @@
 ---
 title: "Health Insurance Premiums: Pre-Tax Savings Explained"
-description: "Health Insurance Premiums: Pre-Tax Savings Explained — everything you need to know about how it works and affects your paycheck."
+description: "If your employer offers health insurance through a Section 125 cafeteria plan (most do), your premium is deducted from your paycheck before federal income…"
 pubDate: 2026-06-15
 tags: ["health insurance","deductions"]
 ---

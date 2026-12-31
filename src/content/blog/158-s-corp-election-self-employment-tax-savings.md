@@ -1,6 +1,6 @@
 ---
 title: "S-Corp Election: How to Save on Self-Employment Taxes"
-description: "S-Corp Election: How to Save on Self-Employment Taxes — a guide for freelancers, consultants, and self-employed workers."
+description: "An S-Corp election doesn't change how much income tax you owe — it changes how much of your business profit is exposed to the 15.3% self-employment tax."
 pubDate: 2026-07-02
 tags: ["S-Corp","self-employed"]
 ---

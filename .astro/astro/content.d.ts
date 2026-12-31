@@ -141,373 +141,9 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"blog": {
-"001-alabama-state-income-tax-guide.md": {
-	id: "001-alabama-state-income-tax-guide.md";
-  slug: "001-alabama-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"002-alaska-state-income-tax-guide.md": {
-	id: "002-alaska-state-income-tax-guide.md";
-  slug: "002-alaska-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"003-arizona-state-income-tax-guide.md": {
-	id: "003-arizona-state-income-tax-guide.md";
-  slug: "003-arizona-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"004-arkansas-state-income-tax-guide.md": {
-	id: "004-arkansas-state-income-tax-guide.md";
-  slug: "004-arkansas-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"005-california-state-income-tax-guide.md": {
-	id: "005-california-state-income-tax-guide.md";
-  slug: "005-california-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"006-colorado-state-income-tax-guide.md": {
-	id: "006-colorado-state-income-tax-guide.md";
-  slug: "006-colorado-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"007-connecticut-state-income-tax-guide.md": {
-	id: "007-connecticut-state-income-tax-guide.md";
-  slug: "007-connecticut-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"008-delaware-state-income-tax-guide.md": {
-	id: "008-delaware-state-income-tax-guide.md";
-  slug: "008-delaware-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"009-florida-state-income-tax-guide.md": {
-	id: "009-florida-state-income-tax-guide.md";
-  slug: "009-florida-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"010-georgia-state-income-tax-guide.md": {
-	id: "010-georgia-state-income-tax-guide.md";
-  slug: "010-georgia-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"011-hawaii-state-income-tax-guide.md": {
-	id: "011-hawaii-state-income-tax-guide.md";
-  slug: "011-hawaii-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"012-idaho-state-income-tax-guide.md": {
-	id: "012-idaho-state-income-tax-guide.md";
-  slug: "012-idaho-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"013-illinois-state-income-tax-guide.md": {
-	id: "013-illinois-state-income-tax-guide.md";
-  slug: "013-illinois-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"014-indiana-state-income-tax-guide.md": {
-	id: "014-indiana-state-income-tax-guide.md";
-  slug: "014-indiana-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"015-iowa-state-income-tax-guide.md": {
-	id: "015-iowa-state-income-tax-guide.md";
-  slug: "015-iowa-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"016-kansas-state-income-tax-guide.md": {
-	id: "016-kansas-state-income-tax-guide.md";
-  slug: "016-kansas-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"017-kentucky-state-income-tax-guide.md": {
-	id: "017-kentucky-state-income-tax-guide.md";
-  slug: "017-kentucky-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"018-louisiana-state-income-tax-guide.md": {
-	id: "018-louisiana-state-income-tax-guide.md";
-  slug: "018-louisiana-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"019-maine-state-income-tax-guide.md": {
-	id: "019-maine-state-income-tax-guide.md";
-  slug: "019-maine-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"020-maryland-state-income-tax-guide.md": {
-	id: "020-maryland-state-income-tax-guide.md";
-  slug: "020-maryland-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"021-massachusetts-state-income-tax-guide.md": {
-	id: "021-massachusetts-state-income-tax-guide.md";
-  slug: "021-massachusetts-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"022-michigan-state-income-tax-guide.md": {
-	id: "022-michigan-state-income-tax-guide.md";
-  slug: "022-michigan-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"023-minnesota-state-income-tax-guide.md": {
-	id: "023-minnesota-state-income-tax-guide.md";
-  slug: "023-minnesota-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"024-mississippi-state-income-tax-guide.md": {
-	id: "024-mississippi-state-income-tax-guide.md";
-  slug: "024-mississippi-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"025-missouri-state-income-tax-guide.md": {
-	id: "025-missouri-state-income-tax-guide.md";
-  slug: "025-missouri-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"026-montana-state-income-tax-guide.md": {
-	id: "026-montana-state-income-tax-guide.md";
-  slug: "026-montana-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"027-nebraska-state-income-tax-guide.md": {
-	id: "027-nebraska-state-income-tax-guide.md";
-  slug: "027-nebraska-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"028-nevada-state-income-tax-guide.md": {
-	id: "028-nevada-state-income-tax-guide.md";
-  slug: "028-nevada-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"029-new-hampshire-state-income-tax-guide.md": {
-	id: "029-new-hampshire-state-income-tax-guide.md";
-  slug: "029-new-hampshire-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"030-new-jersey-state-income-tax-guide.md": {
-	id: "030-new-jersey-state-income-tax-guide.md";
-  slug: "030-new-jersey-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"031-new-mexico-state-income-tax-guide.md": {
-	id: "031-new-mexico-state-income-tax-guide.md";
-  slug: "031-new-mexico-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"032-new-york-state-income-tax-guide.md": {
-	id: "032-new-york-state-income-tax-guide.md";
-  slug: "032-new-york-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"033-north-carolina-state-income-tax-guide.md": {
-	id: "033-north-carolina-state-income-tax-guide.md";
-  slug: "033-north-carolina-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"034-north-dakota-state-income-tax-guide.md": {
-	id: "034-north-dakota-state-income-tax-guide.md";
-  slug: "034-north-dakota-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"035-ohio-state-income-tax-guide.md": {
-	id: "035-ohio-state-income-tax-guide.md";
-  slug: "035-ohio-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"036-oklahoma-state-income-tax-guide.md": {
-	id: "036-oklahoma-state-income-tax-guide.md";
-  slug: "036-oklahoma-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"037-oregon-state-income-tax-guide.md": {
-	id: "037-oregon-state-income-tax-guide.md";
-  slug: "037-oregon-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"038-pennsylvania-state-income-tax-guide.md": {
-	id: "038-pennsylvania-state-income-tax-guide.md";
-  slug: "038-pennsylvania-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"039-rhode-island-state-income-tax-guide.md": {
-	id: "039-rhode-island-state-income-tax-guide.md";
-  slug: "039-rhode-island-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"040-south-carolina-state-income-tax-guide.md": {
-	id: "040-south-carolina-state-income-tax-guide.md";
-  slug: "040-south-carolina-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"041-south-dakota-state-income-tax-guide.md": {
-	id: "041-south-dakota-state-income-tax-guide.md";
-  slug: "041-south-dakota-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"042-tennessee-state-income-tax-guide.md": {
-	id: "042-tennessee-state-income-tax-guide.md";
-  slug: "042-tennessee-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"043-texas-state-income-tax-guide.md": {
-	id: "043-texas-state-income-tax-guide.md";
-  slug: "043-texas-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"044-utah-state-income-tax-guide.md": {
-	id: "044-utah-state-income-tax-guide.md";
-  slug: "044-utah-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"045-vermont-state-income-tax-guide.md": {
-	id: "045-vermont-state-income-tax-guide.md";
-  slug: "045-vermont-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"046-virginia-state-income-tax-guide.md": {
-	id: "046-virginia-state-income-tax-guide.md";
-  slug: "046-virginia-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"047-washington-state-income-tax-guide.md": {
-	id: "047-washington-state-income-tax-guide.md";
-  slug: "047-washington-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"048-west-virginia-state-income-tax-guide.md": {
-	id: "048-west-virginia-state-income-tax-guide.md";
-  slug: "048-west-virginia-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"049-wisconsin-state-income-tax-guide.md": {
-	id: "049-wisconsin-state-income-tax-guide.md";
-  slug: "049-wisconsin-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"050-wyoming-state-income-tax-guide.md": {
-	id: "050-wyoming-state-income-tax-guide.md";
-  slug: "050-wyoming-state-income-tax-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"051-federal-income-tax-brackets-2025.md": {
-	id: "051-federal-income-tax-brackets-2025.md";
-  slug: "051-federal-income-tax-brackets-2025";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "052-how-to-fill-out-w4-form.md": {
 	id: "052-how-to-fill-out-w4-form.md";
   slug: "052-how-to-fill-out-w4-form";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"053-standard-deduction-guide-2025.md": {
-	id: "053-standard-deduction-guide-2025.md";
-  slug: "053-standard-deduction-guide-2025";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -571,20 +207,6 @@ declare module 'astro:content' {
 "062-earned-income-tax-credit-eitc-guide.md": {
 	id: "062-earned-income-tax-credit-eitc-guide.md";
   slug: "062-earned-income-tax-credit-eitc-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"063-child-tax-credit-2025-guide.md": {
-	id: "063-child-tax-credit-2025-guide.md";
-  slug: "063-child-tax-credit-2025-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"064-home-office-deduction-2025.md": {
-	id: "064-home-office-deduction-2025.md";
-  slug: "064-home-office-deduction-2025";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -883,13 +505,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"107-estimated-tax-payments-guide.md": {
-	id: "107-estimated-tax-payments-guide.md";
-  slug: "107-estimated-tax-payments-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "108-how-to-avoid-underpayment-penalties.md": {
 	id: "108-how-to-avoid-underpayment-penalties.md";
   slug: "108-how-to-avoid-underpayment-penalties";
@@ -977,20 +592,6 @@ declare module 'astro:content' {
 "120-property-tax-deductions-homeowners.md": {
 	id: "120-property-tax-deductions-homeowners.md";
   slug: "120-property-tax-deductions-homeowners";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"121-energy-efficiency-tax-credits-2025.md": {
-	id: "121-energy-efficiency-tax-credits-2025.md";
-  slug: "121-energy-efficiency-tax-credits-2025";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"122-electric-vehicle-tax-credit-guide.md": {
-	id: "122-electric-vehicle-tax-credit-guide.md";
-  slug: "122-electric-vehicle-tax-credit-guide";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1177,13 +778,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"149-net-unrealized-appreciation-nua-strategy.md": {
-	id: "149-net-unrealized-appreciation-nua-strategy.md";
-  slug: "149-net-unrealized-appreciation-nua-strategy";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "150-self-employment-tax-guide.md": {
 	id: "150-self-employment-tax-guide.md";
   slug: "150-self-employment-tax-guide";
@@ -1282,13 +876,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"164-section-179-deduction-equipment.md": {
-	id: "164-section-179-deduction-equipment.md";
-  slug: "164-section-179-deduction-equipment";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "165-child-tax-credit-complete-guide.md": {
 	id: "165-child-tax-credit-complete-guide.md";
   slug: "165-child-tax-credit-complete-guide";
@@ -1299,27 +886,6 @@ declare module 'astro:content' {
 "166-child-dependent-care-credit.md": {
 	id: "166-child-dependent-care-credit.md";
   slug: "166-child-dependent-care-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"167-adoption-tax-credit-2025.md": {
-	id: "167-adoption-tax-credit-2025.md";
-  slug: "167-adoption-tax-credit-2025";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"168-american-opportunity-credit-college.md": {
-	id: "168-american-opportunity-credit-college.md";
-  slug: "168-american-opportunity-credit-college";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"169-lifetime-learning-credit-guide.md": {
-	id: "169-lifetime-learning-credit-guide.md";
-  slug: "169-lifetime-learning-credit-guide";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1338,27 +904,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"172-residential-clean-energy-credit.md": {
-	id: "172-residential-clean-energy-credit.md";
-  slug: "172-residential-clean-energy-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"173-work-opportunity-tax-credit-wotc.md": {
-	id: "173-work-opportunity-tax-credit-wotc.md";
-  slug: "173-work-opportunity-tax-credit-wotc";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"174-research-development-tax-credit.md": {
-	id: "174-research-development-tax-credit.md";
-  slug: "174-research-development-tax-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "175-foreign-tax-credit-guide.md": {
 	id: "175-foreign-tax-credit-guide.md";
   slug: "175-foreign-tax-credit-guide";
@@ -1369,27 +914,6 @@ declare module 'astro:content' {
 "176-retirement-savings-contributions-credit.md": {
 	id: "176-retirement-savings-contributions-credit.md";
   slug: "176-retirement-savings-contributions-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"177-plug-in-electric-vehicle-credit.md": {
-	id: "177-plug-in-electric-vehicle-credit.md";
-  slug: "177-plug-in-electric-vehicle-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"178-low-income-housing-tax-credit.md": {
-	id: "178-low-income-housing-tax-credit.md";
-  slug: "178-low-income-housing-tax-credit";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"179-new-markets-tax-credit.md": {
-	id: "179-new-markets-tax-credit.md";
-  slug: "179-new-markets-tax-credit";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1492,13 +1016,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"194-estate-tax-who-pays-how-much.md": {
-	id: "194-estate-tax-who-pays-how-much.md";
-  slug: "194-estate-tax-who-pays-how-much";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "195-moving-to-another-state-tax-considerations.md": {
 	id: "195-moving-to-another-state-tax-considerations.md";
   slug: "195-moving-to-another-state-tax-considerations";
@@ -1509,13 +1026,6 @@ declare module 'astro:content' {
 "196-moving-abroad-us-tax-obligations-expat.md": {
 	id: "196-moving-abroad-us-tax-obligations-expat.md";
   slug: "196-moving-abroad-us-tax-obligations-expat";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"197-death-and-taxes-estate-planning.md": {
-	id: "197-death-and-taxes-estate-planning.md";
-  slug: "197-death-and-taxes-estate-planning";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1534,6 +1044,20 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-paycheck-changes.md": {
+	id: "2026-paycheck-changes.md";
+  slug: "2026-paycheck-changes";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"how-your-paycheck-is-calculated-2026.md": {
+	id: "how-your-paycheck-is-calculated-2026.md";
+  slug: "how-your-paycheck-is-calculated-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 };
 
 	};
@@ -1544,5 +1068,5 @@ declare module 'astro:content' {
 
 	type AnyEntryMap = ContentEntryMap & DataEntryMap;
 
-	export type ContentConfig = typeof import("./../../src/content/config.js");
+	export type ContentConfig = typeof import("../../src/content/config.js");
 }

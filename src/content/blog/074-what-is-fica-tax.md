@@ -1,7 +1,8 @@
 ---
 title: "What Is FICA and How Much Will You Pay?"
-description: "What Is FICA and How Much Will You Pay? — everything you need to know about how it works and affects your paycheck."
+description: "Employers match both halves dollar-for-dollar, so the government ultimately collects 15.3% of most workers' wages between the employee and employer shares…"
 pubDate: 2026-06-15
+updatedDate: 2026-12-03
 tags: ["FICA","payroll"]
 ---
 
@@ -11,9 +12,9 @@ tags: ["FICA","payroll"]
 
 ## The Two Components
 
-| Component | Employee Rate | Cap (2025) |
+| Component | Employee Rate | Cap (2026) |
 |---|---|---|
-| Social Security (OASDI) | 6.2% | $176,100 of wages |
+| Social Security (OASDI) | 6.2% | $184,500 of wages ($176,100 in 2025) |
 | Medicare (Hospital Insurance) | 1.45% | No cap |
 | **Combined FICA** | **7.65%** | — |
 

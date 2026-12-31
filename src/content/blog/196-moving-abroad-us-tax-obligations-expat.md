@@ -1,6 +1,6 @@
 ---
 title: "Moving Abroad: US Tax Obligations as an Expat"
-description: "Moving Abroad: US Tax Obligations as an Expat — how this life event changes your tax situation and take-home pay."
+description: "Unlike almost every other country, the United States taxes based on citizenship, not residency. If you're a U.S. citizen or green card holder living…"
 pubDate: 2026-07-10
 tags: ["expat","international"]
 ---

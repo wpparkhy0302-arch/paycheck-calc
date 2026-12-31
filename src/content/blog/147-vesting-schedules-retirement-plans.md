@@ -1,6 +1,6 @@
 ---
 title: "How Vesting Schedules Work in Retirement Plans"
-description: "How Vesting Schedules Work in Retirement Plans — how retirement accounts and investments affect your tax bill."
+description: "Vesting schedules only apply to employer contributions — matching funds and profit-sharing. Every dollar you personally contribute to a 401(k) is always…"
 pubDate: 2026-06-30
 tags: ["vesting","401k"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "What to Do If You Owe Taxes You Can't Pay"
-description: "What to Do If You Owe Taxes You Can't Pay — a practical guide for US taxpayers in 2025."
+description: "The biggest mistake taxpayers make when they can't pay is not filing at all. The failure-to-file penalty (5% of unpaid tax per month, up to 25%) is ten…"
 pubDate: 2026-06-21
 tags: ["tax debt","IRS"]
 ---

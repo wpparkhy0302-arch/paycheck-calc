@@ -19,12 +19,27 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await post.render();
 
-const pubDate = new Date(post.data.pubDate).toLocaleDateString('en-US', {
-  year: 'numeric', month: 'long', day: 'numeric'
+const fmt = (d: Date) => new Date(d).toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'
 });
+const pubDate = fmt(post.data.pubDate);
+const updated = post.data.updatedDate ? fmt(post.data.updatedDate) : null;
+const canonical = new URL(`/blog/${post.slug}`, Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.pubDate.toISOString(),
+  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
+  mainEntityOfPage: canonical,
+  author: { '@type': 'Person', name: 'Jinsoo Park', url: 'https://www.uspacheckcalc.com/about' },
+  publisher: { '@type': 'Organization', name: 'PaycheckCalc', url: 'https://www.uspacheckcalc.com' },
+};
 ---
 
 <Layout title={post.data.title} description={post.data.description}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <article class="article-wrap">
     <div class="article-hero">
       <div class="container">
@@ -37,7 +52,9 @@ const pubDate = new Date(post.data.pubDate).toLocaleDateString('en-US', {
         </div>
         <h1>{post.data.title}</h1>
         <div class="article-meta">
-          <time datetime={post.data.pubDate.toISOString()}>{pubDate}</time>
+          <span class="byline">By <a href="/about">Jinsoo Park</a></span>
+          <time datetime={post.data.pubDate.toISOString()}>Published {pubDate}</time>
+          {updated && <time datetime={post.data.updatedDate.toISOString()}>· Updated {updated}</time>}
           {post.data.tags && post.data.tags.map((tag: string) => (
             <span class="tag">{tag}</span>
           ))}
@@ -49,6 +66,10 @@ const pubDate = new Date(post.data.pubDate).toLocaleDateString('en-US', {
     <div class="container article-body">
       <div class="prose">
         <Content />
+        <div class="article-footnote">
+          <p><strong>How we check this page:</strong> figures come from IRS, SSA and state revenue department publications and are re-checked when those agencies release new numbers. See our <a href="/editorial-policy">editorial policy</a> and <a href="/methodology">calculator methodology</a>. Found an error? <a href="/contact">Tell us</a>.</p>
+          <p>This article is general information, not tax or legal advice for your situation.</p>
+        </div>
       </div>
 
       <aside class="article-sidebar">
@@ -58,13 +79,15 @@ const pubDate = new Date(post.data.pubDate).toLocaleDateString('en-US', {
           <a href="/" class="sidebar-btn">Open Calculator →</a>
         </div>
         <div class="sidebar-card">
-          <h3>Quick Facts (2024)</h3>
+          <h3>Quick Facts (2026)</h3>
           <ul>
-            <li><strong>Standard Deduction</strong><br/>Single: $14,600<br/>Married: $29,200</li>
-            <li><strong>Social Security</strong><br/>6.2% up to $168,600</li>
-            <li><strong>Medicare</strong><br/>1.45% on all wages</li>
-            <li><strong>No Income Tax States</strong><br/>AK, FL, NV, NH, SD, TN, TX, WA, WY</li>
-          </ul>
+            <li><strong>Standard Deduction</strong><br/>Single: $16,100<br/>Married jointly: $32,200</li>
+            <li><strong>Social Security</strong><br/>6.2% up to $184,500</li>
+            <li><strong>Medicare</strong><br/>1.45% on all wages (+0.9% over $200,000)</li>
+            <li><strong>401(k) limit</strong><br/>$24,500 (+$8,000 age 50+)</li>
+            <li><strong>No tax on wages</strong><br/>AK, FL, NV, NH, SD, TN, TX, WA, WY</li>
+            <li class="src">Sources: IRS Rev. Proc. 2025-32, IR-2025-111, SSA 2026 fact sheet</li>
+</ul>
         </div>
       </aside>
     </div>
@@ -93,6 +116,11 @@ const pubDate = new Date(post.data.pubDate).toLocaleDateString('en-US', {
   .article-hero h1 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; line-height: 1.3; margin-bottom: 12px; }
   .article-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
   .article-meta time { font-size: 0.83rem; opacity: .7; }
+  .byline { font-size: 0.85rem; }
+  .byline a { color: #fff; text-decoration: underline; }
+  .article-footnote { margin-top: 36px; padding: 16px 18px; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; }
+  .article-footnote p { font-size: 0.85rem !important; margin-bottom: 8px !important; }
+  .src { font-size: 0.75rem; color: #6b7280; }
   .tag {
     font-size: 0.72rem;
     font-weight: 600;

@@ -1,6 +1,6 @@
 ---
 title: "Home Office Deduction for Self-Employed: Regular vs Simplified"
-description: "Home Office Deduction for Self-Employed: Regular vs Simplified — a guide for freelancers, consultants, and self-employed workers."
+description: "Self-employed workers who use part of their home exclusively and regularly for business can choose between two IRS methods for the home office deduction…"
 pubDate: 2026-07-01
 tags: ["home office","self-employed"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "How to Roll Over a 401(k): Step-by-Step Guide"
-description: "How to Roll Over a 401(k): Step-by-Step Guide — how retirement accounts and investments affect your tax bill."
+description: "When you leave a job, your old 401(k) doesn't disappear — but it can become harder to manage, often carries higher fees than an IRA, and limits you to…"
 pubDate: 2026-06-30
 tags: ["401k rollover","retirement"]
 ---

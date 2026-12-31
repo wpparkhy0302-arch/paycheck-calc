@@ -1,6 +1,6 @@
 ---
 title: "Dividend Income and Federal Income Taxes"
-description: "Dividend Income and Federal Income Taxes — how retirement accounts and investments affect your tax bill."
+description: "Dividends fall into two categories for tax purposes, and the difference is significant: qualified dividends get preferential tax rates, while ordinary…"
 pubDate: 2026-06-28
 tags: ["dividends","investing"]
 ---

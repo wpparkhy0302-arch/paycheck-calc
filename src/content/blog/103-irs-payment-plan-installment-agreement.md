@@ -1,6 +1,6 @@
 ---
 title: "IRS Payment Plans: Installment Agreement Guide"
-description: "IRS Payment Plans: Installment Agreement Guide — a practical guide for US taxpayers in 2025."
+description: "An IRS installment agreement turns a lump-sum tax bill into manageable monthly payments. Most individual taxpayers qualify for streamlined, largely…"
 pubDate: 2026-06-21
 tags: ["IRS","payment plan"]
 ---

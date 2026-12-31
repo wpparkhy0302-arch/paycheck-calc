@@ -1,7 +1,8 @@
 ---
 title: "How to File Taxes as Married Filing Jointly"
-description: "How to File Taxes as Married Filing Jointly — a practical guide for US taxpayers in 2025."
+description: "Married Filing Jointly (MFJ) combines both spouses' income, deductions, and credits onto a single Form 1040. For the vast majority of married couples, it…"
 pubDate: 2026-06-19
+updatedDate: 2026-12-03
 tags: ["married","filing"]
 ---
 
@@ -25,7 +26,7 @@ You can file jointly if you were legally married as of **December 31** of the ta
 | $501,051 – $751,600 | 35% |
 | Over $751,600 | 37% |
 
-The MFJ standard deduction is $30,000 — exactly double the Single amount, which is why combining incomes rarely produces a worse result than two Single returns would.
+The MFJ standard deduction is $31,500 for 2025 ($32,200 for 2026) — exactly double the Single amount, which is why combining incomes rarely produces a worse result than two Single returns would.
 
 ## Benefits Unique to MFJ
 
@@ -40,9 +41,9 @@ When both spouses earn similar, moderate incomes, MFJ brackets are exactly doubl
 ## Worked Example
 
 Spouse A earns $90,000, Spouse B earns $30,000 — combined $120,000.
-- Taxable income: $120,000 − $30,000 standard deduction = $90,000
+- Taxable income: $120,000 − $31,500 standard deduction = $88,500
 - Entirely within the 10%, 12%, and 22% brackets, with only the top slice taxed at 22%
-- Filed separately, Spouse A alone would have $75,000 of taxable income after their own $15,000 deduction, pushing more of their income into the 22% bracket sooner — MFJ comes out ahead here.
+- Filed separately, Spouse A alone would have $74,250 of taxable income after their own $15,750 deduction, pushing more of their income into the 22% bracket sooner — MFJ comes out ahead here.
 
 ## Joint and Several Liability
 

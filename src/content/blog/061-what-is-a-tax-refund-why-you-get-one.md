@@ -1,6 +1,6 @@
 ---
 title: "What Is a Tax Refund and Why You Get One"
-description: "A tax refund isn't free money — it's your own money returned. Learn why refunds happen and whether you should try to avoid them."
+description: "A federal tax refund occurs when the total federal income tax withheld from your paychecks (shown in W-2 Box 2) exceeds your actual annual tax liability…"
 pubDate: 2026-06-13
 tags: ["tax refund","withholding","federal tax"]
 ---

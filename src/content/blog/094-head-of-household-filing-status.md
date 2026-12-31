@@ -1,7 +1,8 @@
 ---
 title: "Head of Household Filing Status: Requirements"
-description: "Head of Household Filing Status: Requirements — a practical guide for US taxpayers in 2025."
+description: "Head of Household (HOH) is one of the most under-claimed filing statuses on the books. Unmarried taxpayers supporting a dependent frequently default to…"
 pubDate: 2026-06-19
+updatedDate: 2026-12-03
 tags: ["head of household","filing"]
 ---
 
@@ -19,7 +20,7 @@ Head of Household (HOH) is one of the most under-claimed filing statuses on the 
 
 | | Single | Head of Household |
 |---|---|---|
-| Standard deduction | $15,000 | $22,500 |
+| Standard deduction (2025) | $15,750 | $23,625 |
 | 12% bracket ends at | $48,475 | $63,100 |
 | 22% bracket ends at | $103,350 | $100,500 |
 
@@ -32,10 +33,10 @@ This is the detail people miss most often: you don't need to be divorced to clai
 ## Worked Example
 
 A single parent earning $55,000 with one child living with them full-time:
-- As Single: taxable income = $55,000 − $15,000 = $40,000
-- As Head of Household: taxable income = $55,000 − $22,500 = $32,500
+- As Single: taxable income = $55,000 − $15,750 = $39,250
+- As Head of Household: taxable income = $55,000 − $23,625 = $31,375
 
-That $7,500 difference in taxable income, at a 12% marginal rate, is roughly $900 in federal tax savings — before even factoring in the Child Tax Credit, which is available under either status but is easier to combine with HOH's lower bracket thresholds.
+That $7,875 difference in taxable income, at a 12% marginal rate, is roughly $945 in federal tax savings — before even factoring in the Child Tax Credit, which is available under either status but is easier to combine with HOH's lower bracket thresholds.
 
 ## Common Disqualifiers
 

@@ -1,7 +1,8 @@
 ---
 title: "State vs Federal Tax Filing: Key Differences"
-description: "State vs Federal Tax Filing: Key Differences — a practical guide for US taxpayers in 2025."
+description: "Federal and state tax returns share a lot of the same raw data — your W-2, your filing status, your dependents — but calculate tax owed using genuinely…"
 pubDate: 2026-06-22
+updatedDate: 2026-12-03
 tags: ["state tax","federal tax"]
 ---
 
@@ -21,8 +22,8 @@ The federal return builds taxable income from your AGI minus the federal standar
 
 | | Federal | Typical State Pattern |
 |---|---|---|
-| Standard deduction | $15,000 single / $30,000 MFJ (2025) | Varies widely — some match federal, some use a flat fixed amount, some (like Pennsylvania) allow no standard deduction at all |
-| SALT deduction | Capped at $10,000 (itemized only) | Not applicable — you don't deduct state tax on your state return |
+| Standard deduction | $15,750 single / $31,500 MFJ (2025); $16,100 / $32,200 (2026) | Varies widely — some match federal, some use a flat fixed amount, some (like Pennsylvania) allow no standard deduction at all |
+| SALT deduction | Capped at $40,000 (2025) / $40,400 (2026), itemized only | Not applicable — you don't deduct state tax on your state return |
 | Retirement income | Taxable per federal rules | Many states exempt Social Security and/or a portion of pension/401(k) income that the federal return still taxes |
 
 ## Why Your State Refund Can Differ From Logic

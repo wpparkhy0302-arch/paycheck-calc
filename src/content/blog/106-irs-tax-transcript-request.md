@@ -1,6 +1,6 @@
 ---
 title: "How to Request Your IRS Tax Transcript"
-description: "How to Request Your IRS Tax Transcript — a practical guide for US taxpayers in 2025."
+description: "A tax transcript is a summarized record of your return as the IRS processed it — not a photocopy of the actual form you filed. Lenders, financial aid…"
 pubDate: 2026-06-22
 tags: ["transcript","IRS"]
 ---

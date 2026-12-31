@@ -1,6 +1,6 @@
 ---
 title: "Moving to Another State: Tax Considerations"
-description: "Moving to Another State: Tax Considerations — how this life event changes your tax situation and take-home pay."
+description: "State income tax rates range from 0% in nine states to over 13% in California at the top bracket — a bigger swing than most salary negotiations will ever…"
 pubDate: 2026-07-09
 tags: ["moving","state tax"]
 ---

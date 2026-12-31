@@ -1,6 +1,6 @@
 ---
 title: "Roth 401(k) vs Traditional 401(k): Complete Comparison"
-description: "Roth 401(k) vs Traditional 401(k): Complete Comparison — how retirement accounts and investments affect your tax bill."
+description: "Most employer 401(k) plans today let you choose between a traditional (pre-tax) bucket and a Roth (after-tax) bucket — or split contributions between…"
 pubDate: 2026-06-27
 tags: ["401k","Roth"]
 ---

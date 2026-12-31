@@ -1,6 +1,6 @@
 ---
 title: "Adopting a Child: Tax Benefits and Credits"
-description: "Adopting a Child: Tax Benefits and Credits — how this life event changes your tax situation and take-home pay."
+description: "Beyond the standard Child Tax Credit available to any parent, adoptive parents can claim the Adoption Tax Credit — one of the largest credits in the tax…"
 pubDate: 2026-07-07
 tags: ["adoption","life events"]
 ---

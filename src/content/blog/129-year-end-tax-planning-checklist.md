@@ -1,6 +1,6 @@
 ---
 title: "Year-End Tax Planning Checklist"
-description: "Year-End Tax Planning Checklist — actionable strategies to keep more of your paycheck."
+description: "Unlike filing itself, which you can do as late as mid-October with an extension, almost every tax-saving action must happen by December 31 of the tax…"
 pubDate: 2026-06-26
 tags: ["planning","year-end"]
 ---

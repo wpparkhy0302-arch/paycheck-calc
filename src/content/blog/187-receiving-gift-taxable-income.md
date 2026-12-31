@@ -1,6 +1,6 @@
 ---
 title: "Receiving a Gift: Are Gifts Taxable Income?"
-description: "Receiving a Gift: Are Gifts Taxable Income? — how this life event changes your tax situation and take-home pay."
+description: "This surprises a lot of people: if someone gives you cash, a car, or any other gift, you owe $0 in income tax on it, no matter the amount. Gift tax, if it…"
 pubDate: 2026-07-08
 tags: ["gifts","income"]
 ---

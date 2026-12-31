@@ -1,6 +1,6 @@
 ---
 title: "Tax Records: What to Keep and For How Long"
-description: "Tax Records: What to Keep and For How Long — a practical guide for US taxpayers in 2025."
+description: "'Keep tax records for 3 years' is the answer most people repeat, but it's only correct for the simplest situations. The real retention period depends on…"
 pubDate: 2026-06-21
 tags: ["records","filing"]
 ---

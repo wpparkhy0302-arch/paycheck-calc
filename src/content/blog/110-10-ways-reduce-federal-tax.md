@@ -1,7 +1,8 @@
 ---
 title: "10 Legal Ways to Reduce Your Federal Tax Bill"
-description: "10 Legal Ways to Reduce Your Federal Tax Bill — actionable strategies to keep more of your paycheck."
+description: "Most people think about reducing taxes in March, right before the filing deadline — but by then, 90% of the opportunities are gone. The strategies that…"
 pubDate: 2026-06-22
+updatedDate: 2026-12-03
 tags: ["tax savings","strategy"]
 ---
 
@@ -19,7 +20,7 @@ A Health Savings Account is the only account that's triple tax-advantaged: contr
 
 ## 3. Bunch Charitable Donations
 
-Since the standard deduction is $15,000 (single) or $30,000 (married) in 2025, itemizing only helps if your deductions exceed that. "Bunching" two years of charitable giving into one tax year can push you over the threshold in that year, while you take the standard deduction in the off-year.
+Since the standard deduction is $15,750 (single) or $31,500 (married) for 2025 — $16,100 / $32,200 for 2026, itemizing only helps if your deductions exceed that. "Bunching" two years of charitable giving into one tax year can push you over the threshold in that year, while you take the standard deduction in the off-year.
 
 ## 4. Harvest Investment Losses
 
@@ -27,7 +28,7 @@ Selling losing investments to offset capital gains — and up to $3,000 of ordin
 
 ## 5. Claim the Full Child Tax Credit
 
-The Child Tax Credit is worth up to $2,000 per qualifying child under 17, with up to $1,700 refundable. Make sure your W-4's Step 3 reflects the correct number of dependents so withholding — and your eventual refund — matches reality.
+The Child Tax Credit is worth up to $2,200 per qualifying child under 17, with up to $1,700 refundable. Make sure your W-4's Step 3 reflects the correct number of dependents so withholding — and your eventual refund — matches reality.
 
 ## 6. Use a Dependent Care FSA
 

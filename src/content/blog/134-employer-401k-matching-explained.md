@@ -1,6 +1,6 @@
 ---
 title: "How Employer 401(k) Matching Works"
-description: "How Employer 401(k) Matching Works — how retirement accounts and investments affect your tax bill."
+description: "Employer matching is a contribution your company makes to your 401(k), tied to how much you personally contribute. If you don't contribute, in most plans…"
 pubDate: 2026-06-27
 tags: ["401k","employer match"]
 ---
